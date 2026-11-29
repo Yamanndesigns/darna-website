@@ -33,7 +33,9 @@
   --maxw: 1240px;
   --ease: cubic-bezier(.2, .7, .2, 1);
 
-  --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='none' stroke='%233D4A2B' stroke-width='2.4'%3E%3Ccircle cx='0' cy='0' r='14'/%3E%3Ccircle cx='28' cy='0' r='14'/%3E%3Ccircle cx='0' cy='28' r='14'/%3E%3Ccircle cx='28' cy='28' r='14'/%3E%3Ccircle cx='14' cy='14' r='14'/%3E%3C/g%3E%3C/svg%3E");
+  --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='none'%3E%3Cg stroke='%23A87B52' stroke-width='3.4' opacity='.55'%3E%3Ccircle cx='0' cy='0' r='14'/%3E%3Ccircle cx='28' cy='0' r='14'/%3E%3Ccircle cx='0' cy='28' r='14'/%3E%3Ccircle cx='28' cy='28' r='14'/%3E%3Ccircle cx='14' cy='14' r='14'/%3E%3C/g%3E%3Cg stroke='%235A3A22' stroke-width='2.4'%3E%3Ccircle cx='0' cy='0' r='14'/%3E%3Ccircle cx='28' cy='0' r='14'/%3E%3Ccircle cx='0' cy='28' r='14'/%3E%3Ccircle cx='28' cy='28' r='14'/%3E%3Ccircle cx='14' cy='14' r='14'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  --wood: #5A3A22;
+  --wood-light: #8A5E3B;
   --zellige: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%233D4A2B' stroke-width='1'%3E%3Cpath d='M40 10l8.8 12 14.7-2.2-2.2 14.7L73 40l-11.7 8.8 2.2 14.7-14.7-2.2L40 70l-8.8-11.7-14.7 2.2 2.2-14.7L7 40l11.7-8.8-2.2-14.7 14.7 2.2z'/%3E%3Ccircle cx='40' cy='40' r='9'/%3E%3Cpath d='M0 0l10 10M80 0L70 10M0 80l10-10M80 80L70 70'/%3E%3C/g%3E%3C/svg%3E");
 }
 
@@ -707,14 +709,15 @@ a { color: inherit; }
   --p: 14px;
   padding: var(--p);
   background: var(--sand-50) var(--lattice) center / 26px repeat;
-  border: 2px solid var(--olive);
+  border: 3px solid var(--wood);
+  box-shadow: inset 0 0 0 1px var(--wood-light);
   isolation: isolate;
 }
-.lattice img { position: relative; box-shadow: 0 0 0 2px var(--olive), 0 0 0 4px rgba(194, 162, 90, .7); }
+.lattice img { position: relative; box-shadow: 0 0 0 3px var(--wood), 0 0 0 4px var(--wood-light), 0 0 0 6px rgba(194, 162, 90, .55); }
 .arch.lattice img { border-radius: 999px 999px 0 0; }
-.arch--hero.lattice { --p: 28px; }
+.arch--hero.lattice { --p: 28px; box-shadow: inset 0 0 0 1px var(--wood-light), 0 40px 80px -30px rgba(42, 51, 32, .45); }
 .arch--tall.lattice { --p: 24px; }
-.arch--hero-small.lattice, .arch--inset.lattice { --p: 10px; border-width: 2px; background-size: 18px; }
+.arch--hero-small.lattice, .arch--inset.lattice { --p: 10px; border-width: 3px; background-size: 18px; }
 .menu-panel-visual .lattice { --p: 18px; }
 .sig-card .lattice { --p: 12px; background-size: 20px; }
 .arch--keyhole.lattice { --p: 22px; }
@@ -760,71 +763,21 @@ a { color: inherit; }
   .branch--footer-right { width: 170px; top: 10px; right: -50px; }
 }
 
-/* ==========================================================
-   Gallery as a Moorish arcade wall
-   Carved-stucco wall, paired slim columns, multifoil (lobed) arches
-   edged in zellige mosaic and a gold rim, with hanging brass lanterns.
-   ========================================================== */
-:root {
-  --stucco: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='none' stroke-width='1.1'%3E%3Cg stroke='%23D9C7A2' opacity='.9'%3E%3Ccircle cx='22' cy='22' r='11'/%3E%3Ccircle cx='0' cy='0' r='11'/%3E%3Ccircle cx='44' cy='0' r='11'/%3E%3Ccircle cx='0' cy='44' r='11'/%3E%3Ccircle cx='44' cy='44' r='11'/%3E%3Cpath d='M22 6l4 12 12 4-12 4-4 12-4-12-12-4 12-4z'/%3E%3C/g%3E%3Cg stroke='%23FFFDF6' transform='translate(.8 .8)' opacity='.8'%3E%3Ccircle cx='22' cy='22' r='11'/%3E%3Cpath d='M22 6l4 12 12 4-12 4-4 12-4-12-12-4 12-4z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
-  --zellige-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23F4EBDA'/%3E%3Cpath d='M8 2.5l1.6 3.9 3.9 1.6-3.9 1.6L8 13.5 6.4 9.6 2.5 8l3.9-1.6z' fill='%233E5A6E'/%3E%3Ccircle cx='8' cy='8' r='1.5' fill='%23C2A25A'/%3E%3Cpath d='M0 0h3L0 3zM16 0h-3l3 3zM0 16h3l-3-3zM16 16h-3l3-3z' fill='%235C6B3C'/%3E%3C/svg%3E");
-}
-.gallery { padding-top: clamp(120px, 14vw, 190px); }
-.arcade {
-  position: relative; z-index: 1;
-  display: grid; grid-template-columns: repeat(4, 1fr);
-  padding: 30px 18px 0;
-  background: #F3EADA var(--stucco) center / 44px repeat;
-  border: 1px solid #D6C298;
-  box-shadow: inset 0 0 0 7px #F3EADA, inset 0 0 0 8px rgba(194,162,90,.55), 0 30px 60px -40px rgba(42,51,32,.45);
-}
-.arcade::before, .arcade::after {               /* gold-and-mosaic friezes, top and bottom of the wall */
-  content: ""; position: absolute; left: 0; right: 0; height: 12px;
-  background: var(--zellige-tile) 0 0 / 12px repeat-x;
-  border-block: 2px solid #C2A25A;
-}
-.arcade::before { top: 0; }
-.arcade::after { bottom: 0; }
-.arcade-cell {
-  position: relative; margin: 0; cursor: zoom-in;
-  padding: 0 16px 40px;
-  /* paired slim columns with gilded capitals at each side of the arch */
-  background:
-    linear-gradient(#C9A75F, #8F6F33) 2px 39% / 13px 7px no-repeat,
-    linear-gradient(90deg, #E2D2B0, #FFF9EC 45%, #D2BD93) 5px calc(100% - 40px) / 7px 54% no-repeat,
-    linear-gradient(#C9A75F, #8F6F33) calc(100% - 2px) 39% / 13px 7px no-repeat,
-    linear-gradient(90deg, #E2D2B0, #FFF9EC 45%, #D2BD93) calc(100% - 5px) calc(100% - 40px) / 7px 54% no-repeat;
-}
-.arcade-cell::after {                             /* zellige band under each row */
-  content: ""; position: absolute; left: -2px; right: -2px; bottom: 14px; height: 10px;
-  background: var(--zellige-tile) 0 0 / 10px repeat-x;
-  border-block: 1px solid rgba(194,162,90,.8);
-}
-.arcade-mosaic, .arcade-gold, .arcade-cell img { clip-path: url(#multifoil); }
-.arcade-mosaic { aspect-ratio: 4 / 5; padding: 8px; background: var(--zellige-tile) 0 0 / 12px repeat; }
-.arcade-gold { height: 100%; padding: 3px; background: linear-gradient(160deg, #EBD08F, #B8903F 55%, #7E5F27); }
-.arcade-cell img { width: 100%; height: 100%; object-fit: cover; transition: filter .6s var(--ease); filter: saturate(.92) contrast(1.04) sepia(.06); }
-.arcade-cell:hover img { filter: saturate(1) contrast(1.06) brightness(1.06); }
 
-/* Hanging brass lanterns */
+
+/* Hanging Moroccan lanterns at the top corners of the gallery */
 .lantern {
   position: absolute; top: 0; z-index: 3;
-  width: clamp(70px, 7vw, 108px); aspect-ratio: 80 / 250; height: auto;
-  transform-origin: 50% 0; animation: sway 6s ease-in-out infinite;
-  filter: drop-shadow(0 8px 18px rgba(217, 140, 43, .35));
+  width: clamp(78px, 7.5vw, 118px); aspect-ratio: 100 / 290; height: auto;
+  transform-origin: 50% 0; animation: sway 7s ease-in-out infinite;
+  filter: drop-shadow(0 10px 16px rgba(90, 58, 34, .25));
   pointer-events: none;
 }
-.lantern--left { left: clamp(10px, 4vw, 70px); }
-.lantern--right { right: clamp(10px, 4vw, 70px); animation-delay: -3s; }
-@keyframes sway { 0%, 100% { transform: rotate(-2.2deg); } 50% { transform: rotate(2.2deg); } }
-
-@media (max-width: 1080px) { .arcade { grid-template-columns: repeat(3, 1fr); } }
-@media (max-width: 640px) {
-  .arcade { grid-template-columns: repeat(2, 1fr); padding: 24px 8px 0; }
-  .arcade-cell { padding: 0 11px 30px; background-size: 9px 5px, 5px 52%, 9px 5px, 5px 52%; background-position: 1px 39%, 3px calc(100% - 30px), calc(100% - 1px) 39%, calc(100% - 3px) calc(100% - 30px); }
-  .arcade-cell::after { bottom: 10px; height: 8px; }
-  .arcade-mosaic { padding: 6px; }
-  .lantern { width: 40px; }
-  .gallery .section-head { padding: 0 34px; }
-}
+.lantern--left { left: clamp(8px, 4vw, 80px); }
+.lantern--right { right: clamp(8px, 4vw, 80px); animation-delay: -3.5s; }
+@keyframes sway { 0%, 100% { transform: rotate(-1.8deg); } 50% { transform: rotate(1.8deg); } }
+@media (max-width: 640px) { .lantern { width: 52px; } }
 @media (prefers-reduced-motion: reduce) { .lantern { animation: none; } }
+/* keep the gallery heading clear of the lanterns on narrower screens */
+@media (max-width: 1440px) { .gallery .section-head { padding-inline: clamp(0px, 9vw - 40px, 90px); } }
+@media (max-width: 640px) { .gallery .section-head { padding-inline: 46px; } }
