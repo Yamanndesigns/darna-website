@@ -781,3 +781,20 @@ a { color: inherit; }
 /* keep the gallery heading clear of the lanterns on narrower screens */
 @media (max-width: 1440px) { .gallery .section-head { padding-inline: clamp(0px, 9vw - 40px, 90px); } }
 @media (max-width: 640px) { .gallery .section-head { padding-inline: 46px; } }
+
+/* Gallery label without the leading rule */
+.section-label--plain::before { display: none; }
+
+/* ==========================================================
+   Gallery photos in scalloped (multifoil) Moorish arches:
+   walnut rim → carved wood lattice band → gold fillet → photo,
+   each layer cut to the same lobed arch.
+   ========================================================== */
+.tile--mf { background: none; border-radius: 0; overflow: visible; }
+.tile--mf::after { display: none; }
+.mf-rim, .mf-lattice, .mf-gold, .tile--mf img { clip-path: url(#multifoil); }
+.mf-rim { height: 100%; padding: 3px; background: linear-gradient(160deg, #7A5234, var(--wood) 60%, #3F2716); filter: drop-shadow(0 14px 22px rgba(63, 39, 22, .18)); }
+.mf-lattice { height: 100%; padding: 10px; background: var(--sand-50) var(--lattice) center / 20px repeat; }
+.mf-gold { height: 100%; padding: 2px; background: linear-gradient(160deg, #EBD08F, #B8903F 55%, #7E5F27); }
+.tile--mf img { width: 100%; height: 100%; object-fit: cover; box-shadow: none; border-radius: 0; }
+@media (max-width: 640px) { .mf-lattice { padding: 7px; background-size: 16px; } }
