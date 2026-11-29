@@ -292,13 +292,13 @@ a { color: inherit; }
   border-radius: 999px 999px 0 0;
   pointer-events: none;
 }
-.hero-visual::before {
-  /* outline arch offset behind */
-  content: ""; position: absolute; inset: -18px -18px 18px 18px;
-  border: 1px solid var(--gold);
-  border-radius: 999px 999px 0 0;
-  opacity: .55;
+/* Moorish arabesque frame: double arch band, alfiz and spandrel scrolls */
+.arch-frame {
+  position: absolute; left: -11.5%; top: 0; margin-top: -11.5%;
+  width: 123%; max-width: none; height: auto;
+  pointer-events: none; z-index: 1;
 }
+.arch--hero, .arch--hero-small, .hero-badge { z-index: 2; }
 .arch--hero-small {
   position: absolute; left: -16%; bottom: -8%;
   width: 42%; aspect-ratio: 3 / 4;
