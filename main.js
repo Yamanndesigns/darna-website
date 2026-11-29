@@ -80,8 +80,8 @@ document.documentElement.classList.add('js');
   const lb = document.querySelector('.lightbox');
   const lbImg = lb.querySelector('img');
   const close = () => { lb.hidden = true; document.body.style.overflow = ''; };
-  document.querySelectorAll('.tile img').forEach((img) => {
-    img.parentElement.addEventListener('click', () => {
+  document.querySelectorAll('.arcade-cell img, .tile img').forEach((img) => {
+    img.closest('figure').addEventListener('click', () => {
       lbImg.src = img.src; lbImg.alt = img.alt;
       lb.hidden = false; document.body.style.overflow = 'hidden';
       lb.querySelector('.lightbox-close').focus();
