@@ -21,7 +21,7 @@ document.documentElement.classList.add('js');
 
   /* Olive branches slide in from the sides */
   document.querySelectorAll('.branch:not(.branch--footer)').forEach((b) => {
-    const fromRight = /right|story/.test(b.className.baseVal ?? b.getAttribute('class'));
+    const fromRight = /right|branch--story(\s|$)/.test(b.className.baseVal ?? b.getAttribute('class'));
     b.classList.add(fromRight ? 'from-right' : 'from-left');
   });
 

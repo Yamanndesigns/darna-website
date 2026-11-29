@@ -33,6 +33,7 @@
   --maxw: 1240px;
   --ease: cubic-bezier(.2, .7, .2, 1);
 
+  --lattice: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' viewBox='0 0 28 28'%3E%3Cg fill='none' stroke='%233D4A2B' stroke-width='2.4'%3E%3Ccircle cx='0' cy='0' r='14'/%3E%3Ccircle cx='28' cy='0' r='14'/%3E%3Ccircle cx='0' cy='28' r='14'/%3E%3Ccircle cx='28' cy='28' r='14'/%3E%3Ccircle cx='14' cy='14' r='14'/%3E%3C/g%3E%3C/svg%3E");
   --zellige: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%233D4A2B' stroke-width='1'%3E%3Cpath d='M40 10l8.8 12 14.7-2.2-2.2 14.7L73 40l-11.7 8.8 2.2 14.7-14.7-2.2L40 70l-8.8-11.7-14.7 2.2 2.2-14.7L7 40l11.7-8.8-2.2-14.7 14.7 2.2z'/%3E%3Ccircle cx='40' cy='40' r='9'/%3E%3Cpath d='M0 0l10 10M80 0L70 10M0 80l10-10M80 80L70 70'/%3E%3C/g%3E%3C/svg%3E");
 }
 
@@ -142,9 +143,9 @@ a { color: inherit; }
 /* ---------- Olive branches ---------- */
 .branch {
   position: absolute;
-  width: clamp(220px, 30vw, 440px);
+  width: clamp(300px, 40vw, 640px);
   height: auto;
-  aspect-ratio: 470 / 260;
+  aspect-ratio: 560 / 340;
   color: var(--olive-leaf);
   pointer-events: none;
   z-index: 1;
@@ -153,8 +154,9 @@ a { color: inherit; }
 }
 .branch.from-left  { transform: translateX(-60%) rotate(var(--r, 0deg)); }
 .branch.from-right { transform: translateX(60%) scaleX(-1) rotate(var(--r, 0deg)); }
-.branch.is-in.from-left  { opacity: .9; transform: translateX(0) rotate(var(--r, 0deg)); }
-.branch.is-in.from-right { opacity: .9; transform: translateX(0) scaleX(-1) rotate(var(--r, 0deg)); }
+.branch--sprig { aspect-ratio: 400 / 320; width: clamp(240px, 28vw, 440px); }
+.branch.is-in.from-left  { opacity: 1; transform: translateX(0) rotate(var(--r, 0deg)); }
+.branch.is-in.from-right { opacity: 1; transform: translateX(0) scaleX(-1) rotate(var(--r, 0deg)); }
 
 /* ==========================================================
    Header
@@ -293,11 +295,7 @@ a { color: inherit; }
   pointer-events: none;
 }
 /* Moorish arabesque frame: double arch band, alfiz and spandrel scrolls */
-.arch-frame {
-  position: absolute; left: -11.5%; top: 0; margin-top: -11.5%;
-  width: 123%; max-width: none; height: auto;
-  pointer-events: none; z-index: 1;
-}
+
 .arch--hero, .arch--hero-small, .hero-badge { z-index: 2; }
 .arch--hero-small {
   position: absolute; left: -16%; bottom: -8%;
@@ -317,8 +315,8 @@ a { color: inherit; }
 .hero-badge svg { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); color: var(--gold); opacity: .35; animation: spin 40s linear infinite; }
 .hero-badge span { position: relative; }
 
-.branch--hero-left  { left: -70px; bottom: -40px; --r: -4deg; width: clamp(200px, 26vw, 400px); }
-.branch--hero-right { right: -60px; top: 110px; --r: 10deg; width: clamp(220px, 30vw, 460px); }
+.branch--hero-left  { left: -110px; bottom: -120px; --r: -6deg; width: clamp(300px, 34vw, 560px); }
+.branch--hero-right { right: -120px; top: 70px; --r: 14deg; width: clamp(320px, 40vw, 640px); }
 
 
 /* ==========================================================
@@ -378,7 +376,11 @@ a { color: inherit; }
 .pillars span { font-size: 14px; color: var(--muted); }
 .pillars span[lang="ar"] { font-size: 19px; color: var(--gold); text-align: left; }
 
-.branch--story { right: -70px; top: 60px; --r: -12deg; }
+.branch--story { right: -110px; top: 30px; --r: -10deg; }
+.branch--story-left { left: -80px; bottom: 20px; --r: -20deg; }
+.branch--sig-left { left: -70px; top: 30px; --r: -12deg; }
+.branch--gallery-right { right: -130px; bottom: -30px; --r: -6deg; }
+.branch--visit-left { left: -70px; top: 60px; --r: -16deg; }
 
 /* ==========================================================
    Signatures
@@ -388,7 +390,7 @@ a { color: inherit; }
 .sig-card { text-align: center; }
 .sig-card:nth-child(even) { margin-top: 56px; }
 .sig-card .arch { aspect-ratio: 3 / 4; margin-bottom: 22px; }
-.sig-card:hover .arch img { transform: scale(1.06); }
+.sig-card:hover .arch img { filter: saturate(.95) contrast(1.05) sepia(.04) brightness(1.06); }
 .sig-ar { font-family: var(--f-ar-display) !important; color: var(--gold); font-size: 20px; margin: 0; text-align: center; }
 .sig-card h3 { font-family: var(--f-display); font-weight: 500; font-size: 26px; margin: 2px 0 8px; color: var(--olive-deep); line-height: 1.15; }
 .sig-card p:last-child { font-size: 15px; color: var(--muted); margin: 0 auto; max-width: 260px; }
@@ -483,7 +485,7 @@ a { color: inherit; }
   background: linear-gradient(180deg, transparent 60%, rgba(42,51,32,.35));
   opacity: 0; transition: opacity .5s;
 }
-.tile:hover img { transform: scale(1.05); }
+.tile:hover img { filter: saturate(.95) contrast(1.05) sepia(.04) brightness(1.06); }
 .tile:hover::after { opacity: 1; }
 
 /* ==========================================================
@@ -585,7 +587,7 @@ a { color: inherit; }
   background: var(--olive-ink); color: var(--sand-300);
   padding: 90px 0 40px; text-align: center;
 }
-.branch--footer { left: 50%; top: 24px; width: 260px; margin-left: -130px; color: var(--olive); opacity: .9 !important; transform: none !important; }
+.branch--footer { left: 50%; top: 10px; width: 340px; margin-left: -170px; color: var(--olive); opacity: .9 !important; transform: none !important; }
 .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 26px; }
 .footer-ar { font-family: var(--f-ar-display) !important; font-size: clamp(48px, 7vw, 84px); color: var(--gold); margin: 30px 0 0; line-height: 1.2; opacity: .9; text-align: center; }
 .logo--footer .logo-mark { height: 76px; filter: none; }
@@ -668,8 +670,10 @@ a { color: inherit; }
 @media (max-width: 640px) {
   body { font-size: 16px; }
   .hero-visual { width: 74%; margin-left: 18%; }
-  .branch--hero-right { top: auto; bottom: 34%; }
-  .branch--hero-left { bottom: 3%; }
+  .branch { width: 260px; }
+  .branch--sprig { width: 210px; }
+  .branch--hero-right { top: auto; bottom: 30%; right: -90px; width: 300px; }
+  .branch--hero-left { bottom: -40px; width: 260px; }
   .arch--hero-small { left: -26%; }
   .hero-badge { width: 92px; height: 92px; font-size: 14px; right: -12px; }
   .hero-actions .btn { flex: 1 1 auto; }
@@ -694,4 +698,37 @@ a { color: inherit; }
   .visit-card { padding: 70px 22px 32px; }
   .section-head.split { display: block; }
   .section-intro { margin-top: 16px; }
+}
+
+/* ==========================================================
+   Mashrabiya lattice frames around every photo
+   A carved-screen band (interlocking circles) between two solid rails,
+   following each photo's own shape.
+   ========================================================== */
+.lattice {
+  --p: 14px;
+  padding: var(--p);
+  background: var(--sand-50) var(--lattice) center / 26px repeat;
+  border: 2px solid var(--olive);
+  isolation: isolate;
+}
+.lattice img { position: relative; box-shadow: 0 0 0 2px var(--olive), 0 0 0 4px rgba(194, 162, 90, .7); }
+.arch.lattice img { border-radius: 999px 999px 0 0; }
+.arch--hero.lattice { --p: 28px; }
+.arch--tall.lattice { --p: 24px; }
+.arch--hero-small.lattice, .arch--inset.lattice { --p: 10px; border-width: 2px; background-size: 18px; }
+.menu-panel-visual .lattice { --p: 18px; }
+.sig-card .lattice { --p: 12px; background-size: 20px; }
+.arch--keyhole.lattice { --p: 22px; }
+.arch--keyhole.lattice img { border-radius: 50% 50% 2px 2px / 38% 38% 2px 2px; }
+.arch--hero.lattice::after, .arch--tall.lattice::after { inset: calc(var(--p) + 12px); }
+.tile.lattice { --p: 9px; border-radius: 4px; background-size: 18px; }
+.tile.lattice img { border-radius: 1px; }
+.tile--arch.lattice { border-radius: 999px 999px 4px 4px; }
+.tile--arch.lattice img { border-radius: 999px 999px 1px 1px; }
+.tile.lattice::after { inset: var(--p); border-radius: inherit; }
+@media (max-width: 640px) {
+  .arch--hero.lattice { --p: 18px; }
+  .arch--tall.lattice { --p: 18px; }
+  .sig-card .lattice { --p: 8px; background-size: 16px; }
 }
