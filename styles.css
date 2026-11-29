@@ -312,8 +312,8 @@ a { color: inherit; }
 .hero-badge svg { position: absolute; inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); color: var(--gold); opacity: .35; animation: spin 40s linear infinite; }
 .hero-badge span { position: relative; }
 
-.branch--hero-left  { left: -110px; bottom: -120px; --r: -6deg; width: clamp(300px, 34vw, 560px); }
-.branch--hero-right { right: -120px; top: 70px; --r: 14deg; width: clamp(320px, 40vw, 640px); }
+.branch--hero-left  { left: 24px; bottom: 16px; --r: 2deg; width: clamp(180px, 15vw, 250px); }
+.branch--hero-right { right: 48px; top: 70px; --r: 14deg; width: clamp(320px, 40vw, 640px); }
 
 
 /* ==========================================================
@@ -373,11 +373,11 @@ a { color: inherit; }
 .pillars span { font-size: 14px; color: var(--muted); }
 .pillars span[lang="ar"] { font-size: 19px; color: var(--gold); text-align: left; }
 
-.branch--story { right: 24px; top: 6px; --r: -8deg; width: clamp(260px, 30vw, 470px); }
-.branch--story-left { left: -80px; bottom: 20px; --r: -20deg; }
-.branch--sig-left { left: -70px; top: 30px; --r: -12deg; }
-.branch--gallery-right { right: -130px; bottom: -30px; --r: -6deg; }
-.branch--visit-left { left: -70px; top: 60px; --r: -16deg; }
+.branch--story { right: 24px; top: 40px; --r: -8deg; width: clamp(260px, 30vw, 470px); }
+.branch--story-left { left: 48px; bottom: 70px; --r: -20deg; }
+.branch--sig-left { left: 48px; top: 48px; --r: -12deg; }
+.branch--gallery-right { right: 48px; bottom: 48px; --r: -6deg; }
+.branch--visit-left { left: 48px; top: 60px; --r: -16deg; }
 
 /* ==========================================================
    Signatures
@@ -406,8 +406,8 @@ a { color: inherit; }
   content: ""; position: absolute; inset: 0;
   background-image: var(--zellige); background-size: 96px; opacity: .08; filter: invert(1);
 }
-.branch--menu-left  { left: -50px; top: 90px; --r: 14deg; color: var(--olive-soft); }
-.branch--menu-right { right: -50px; bottom: 120px; --r: -10deg; color: var(--olive-soft); }
+.branch--menu-left  { left: 48px; top: 70px; --r: 14deg; width: clamp(220px, 22vw, 340px); z-index: 3; }
+.branch--menu-right { right: 48px; top: 70px; --r: 12deg; width: clamp(220px, 22vw, 340px); z-index: 3; }
 
 .menu-card {
   position: relative; z-index: 2;
@@ -501,7 +501,7 @@ a { color: inherit; }
     linear-gradient(100deg, rgba(30,37,23,.96) 0%, rgba(42,51,32,.9) 55%, rgba(61,74,43,.82) 100%),
     url("images/brick-texture.jpg") center / 560px repeat;
 }
-.branch--cater { left: -60px; bottom: 40px; --r: -8deg; color: var(--olive-soft); }
+.branch--cater { left: 48px; bottom: 40px; --r: -8deg; color: var(--olive-soft); }
 .catering-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(48px, 8vw, 110px); align-items: center; position: relative; z-index: 2; }
 
 /* keyhole / horseshoe arch */
@@ -586,8 +586,8 @@ a { color: inherit; }
   background: var(--olive-ink); color: var(--sand-300);
   padding: 90px 0 40px; text-align: center;
 }
-.branch--footer-left { left: -90px; bottom: 30px; --r: -12deg; width: clamp(260px, 30vw, 470px); }
-.branch--footer-right { right: -70px; top: 24px; --r: 14deg; width: clamp(200px, 22vw, 360px); }
+.branch--footer-left { left: 48px; bottom: 64px; --r: -12deg; width: clamp(260px, 30vw, 470px); }
+.branch--footer-right { right: 48px; top: 48px; --r: 14deg; width: clamp(200px, 22vw, 360px); }
 .footer-inner { display: flex; flex-direction: column; align-items: center; gap: 26px; }
 .footer-ar { font-family: var(--f-ar-display) !important; font-size: clamp(48px, 7vw, 84px); color: var(--gold); margin: 30px 0 0; line-height: 1.2; opacity: .9; text-align: center; }
 .logo--footer .logo-mark { height: 76px; filter: none; }
@@ -673,8 +673,8 @@ a { color: inherit; }
   .hero-visual { width: 74%; margin-left: 18%; }
   .branch { width: 260px; }
   .branch--sprig { width: 210px; }
-  .branch--hero-right { top: auto; bottom: 30%; right: -90px; width: 300px; }
-  .branch--hero-left { bottom: -40px; width: 260px; }
+  .branch--hero-right { top: auto; bottom: 30%; right: 48px; width: 300px; }
+  .branch--hero-left { bottom: 48px; width: 260px; }
   .arch--hero-small { left: -26%; }
   .hero-badge { width: 92px; height: 92px; font-size: 14px; right: -12px; }
   .hero-actions .btn { flex: 1 1 auto; }
@@ -755,12 +755,12 @@ a { color: inherit; }
 /* Single-column layouts: tuck the two story branches into the top corners,
    in the empty space above the photo, so they never cross the text */
 @media (max-width: 900px) {
-  .branch--story { width: 190px; top: -6px; right: 4px; --r: -4deg; }
-  .branch--sprig.branch--story-left { width: 150px; top: -10px; bottom: auto; left: -30px; --r: -10deg; }
+  .branch--story { width: 190px; top: 48px; right: 4px; --r: -4deg; }
+  .branch--sprig.branch--story-left { width: 150px; top: 48px; bottom: auto; left: 48px; --r: -10deg; }
 }
 @media (max-width: 640px) {
-  .branch--footer-left { width: 210px; bottom: -40px; left: -60px; }
-  .branch--footer-right { width: 170px; top: 10px; right: -50px; }
+  .branch--footer-left { width: 210px; bottom: 48px; left: 48px; }
+  .branch--footer-right { width: 170px; top: 48px; right: 48px; }
 }
 
 
@@ -823,3 +823,11 @@ a { color: inherit; }
 .shape-round :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-round); }
 .lat-stars .mf-lattice { background-image: var(--lattice-stars); background-size: 22px; }
 .lat-trellis .mf-lattice { background-image: var(--lattice-trellis); background-size: 18px; }
+
+/* Section labels: words only, no leading/trailing rules */
+.section-label::before, .section-label::after { display: none !important; }
+@media (max-width: 640px) {
+  .branch--menu-left, .branch--menu-right { width: 130px; top: 36px; }
+  .branch--menu-left { left: 6px; }
+  .branch--menu-right { right: 6px; }
+}
