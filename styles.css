@@ -765,22 +765,33 @@ a { color: inherit; }
 
 
 
-/* Hanging Moroccan lanterns at the top corners of the gallery */
+/* Hanging Moroccan lanterns: hung from the top of the gallery, aligned with the
+   photo grid's outer edges, with the heading centred between them. */
+.gallery { --lw: clamp(64px, 7vw, 108px); --pad: clamp(88px, 12vw, 160px); }
 .lantern {
-  position: absolute; top: 0; z-index: 3;
-  width: clamp(78px, 7.5vw, 118px); aspect-ratio: 100 / 290; height: auto;
+  position: absolute; z-index: 1; top: calc(-1 * var(--pad));
+  width: var(--lw); aspect-ratio: 100 / 290; height: auto;
   transform-origin: 50% 0; animation: sway 7s ease-in-out infinite;
   filter: drop-shadow(0 10px 16px rgba(90, 58, 34, .25));
   pointer-events: none;
 }
-.lantern--left { left: clamp(8px, 4vw, 80px); }
-.lantern--right { right: clamp(8px, 4vw, 80px); animation-delay: -3.5s; }
+.lantern--left { left: var(--gutter); }
+.lantern--right { right: var(--gutter); animation-delay: -3.5s; }
 @keyframes sway { 0%, 100% { transform: rotate(-1.8deg); } 50% { transform: rotate(1.8deg); } }
-@media (max-width: 640px) { .lantern { width: 52px; } }
 @media (prefers-reduced-motion: reduce) { .lantern { animation: none; } }
-/* keep the gallery heading clear of the lanterns on narrower screens */
-@media (max-width: 1440px) { .gallery .section-head { padding-inline: clamp(0px, 9vw - 40px, 90px); } }
-@media (max-width: 640px) { .gallery .section-head { padding-inline: 46px; } }
+
+.gallery .section-head.split {
+  display: block; text-align: center;
+  padding-inline: calc(var(--lw) + 24px);
+  min-height: calc(var(--lw) * 2.9 - var(--pad));
+}
+.gallery .section-head .section-label { justify-content: center; }
+.gallery .section-head .section-title { margin-bottom: 18px; }
+.gallery .section-intro { max-width: 440px; margin: 0 auto; }
+@media (max-width: 640px) {
+  .gallery { --lw: 46px; }
+  .gallery .section-head.split { padding-inline: calc(var(--lw) + 10px); }
+}
 
 /* Gallery label without the leading rule */
 .section-label--plain::before { display: none; }
