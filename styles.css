@@ -420,14 +420,6 @@ a { color: inherit; }
   border-radius: 640px 640px 0 0 / 250px 250px 0 0;
   pointer-events: none;
 }
-/* Darna in Arabic, set into the crown of the menu arch like an engraved crest */
-.menu-crest {
-  display: block; text-align: center !important;
-  font-family: var(--f-ar-display) !important; font-weight: 700;
-  font-size: clamp(54px, 7vw, 92px); line-height: 1;
-  color: var(--gold); opacity: .32;
-  margin: clamp(-56px, -5vw, -30px) 0 18px;
-}
 .menu-note strong { color: var(--olive); font-weight: 500; }
 .menu-note { color: var(--muted); max-width: 520px; margin: -8px auto 0; font-size: 16px; }
 
