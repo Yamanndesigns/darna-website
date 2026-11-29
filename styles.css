@@ -371,7 +371,7 @@ a { color: inherit; }
 .pillars span { font-size: 14px; color: var(--muted); }
 .pillars span[lang="ar"] { font-size: 19px; color: var(--gold); text-align: left; }
 
-.branch--story { right: -110px; top: 30px; --r: -10deg; }
+.branch--story { right: 24px; top: 6px; --r: -8deg; width: clamp(260px, 30vw, 470px); }
 .branch--story-left { left: -80px; bottom: 20px; --r: -20deg; }
 .branch--sig-left { left: -70px; top: 30px; --r: -12deg; }
 .branch--gallery-right { right: -130px; bottom: -30px; --r: -6deg; }
@@ -743,4 +743,14 @@ a { color: inherit; }
   /* arch height ≈ width × 1.35 + frame, kept inside the space under the header */
   .hero-visual { width: min(100%, 470px, calc((100svh - 190px) / 1.42)); }
   .arch--hero-small { bottom: -4%; }
+}
+
+/* Branches always sit behind text and photos, never on top of them */
+.container { z-index: 2; }
+
+/* Single-column layouts: tuck the two story branches into the top corners,
+   in the empty space above the photo, so they never cross the text */
+@media (max-width: 900px) {
+  .branch--story { width: 190px; top: -6px; right: 4px; --r: -4deg; }
+  .branch--sprig.branch--story-left { width: 150px; top: -10px; bottom: auto; left: -30px; --r: -10deg; }
 }
