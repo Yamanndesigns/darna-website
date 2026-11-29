@@ -735,3 +735,18 @@ a { color: inherit; }
   .arch--tall.lattice { --p: 18px; }
   .sig-card .lattice { --p: 8px; background-size: 16px; }
 }
+
+/* ==========================================================
+   Opening section fits the first screen on desktop/laptop.
+   Type and the arch scale with the window height as well as width,
+   so nothing spills below the fold on shorter laptop screens.
+   ========================================================== */
+@media (min-width: 901px) {
+  .hero { height: 100vh; height: 100svh; min-height: 620px; padding: 104px 0 40px; }
+  .hero-title { font-size: clamp(44px, min(7.2vw, 10.5vh), 104px); margin-bottom: min(18px, 1.8vh); }
+  .eyebrow { margin-bottom: min(24px, 2.4vh); }
+  .hero-lede { margin-bottom: min(40px, 3.6vh); font-size: clamp(16px, 2vh, 18px); }
+  /* arch height ≈ width × 1.35 + frame, kept inside the space under the header */
+  .hero-visual { width: min(100%, 470px, calc((100svh - 190px) / 1.42)); }
+  .arch--hero-small { bottom: -4%; }
+}
