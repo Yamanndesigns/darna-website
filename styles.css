@@ -803,9 +803,23 @@ a { color: inherit; }
    ========================================================== */
 .tile--mf { background: none; border-radius: 0; overflow: visible; }
 .tile--mf::after { display: none; }
-.mf-rim, .mf-lattice, .mf-gold, .tile--mf img { clip-path: url(#multifoil); }
+.mf-rim, .mf-lattice, .mf-gold, .tile--mf img { clip-path: url(#arch-mf7); }
 .mf-rim { height: 100%; padding: 3px; background: linear-gradient(160deg, #7A5234, var(--wood) 60%, #3F2716); filter: drop-shadow(0 14px 22px rgba(63, 39, 22, .18)); }
 .mf-lattice { height: 100%; padding: 10px; background: var(--sand-50) var(--lattice) center / 20px repeat; }
 .mf-gold { height: 100%; padding: 2px; background: linear-gradient(160deg, #EBD08F, #B8903F 55%, #7E5F27); }
 .tile--mf img { width: 100%; height: 100%; object-fit: cover; box-shadow: none; border-radius: 0; }
 @media (max-width: 640px) { .mf-lattice { padding: 7px; background-size: 16px; } }
+
+/* ---- Variety: six arch shapes and three carved-wood lattice patterns ---- */
+:root {
+  --lattice-stars: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cg fill='none' stroke-linejoin='round'%3E%3Cpath d='M12 2l3 6.5 6.5 3.5-6.5 3-3 7-3-7-6.5-3 6.5-3.5z' stroke='%23A87B52' stroke-width='3.2' opacity='.5'/%3E%3Cpath d='M12 2l3 6.5 6.5 3.5-6.5 3-3 7-3-7-6.5-3 6.5-3.5z' stroke='%235A3A22' stroke-width='2.2'/%3E%3Cpath d='M0 0l3 3M24 0l-3 3M0 24l3-3M24 24l-3-3' stroke='%235A3A22' stroke-width='2.2'/%3E%3C/g%3E%3C/svg%3E");
+  --lattice-trellis: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cg fill='none'%3E%3Cpath d='M0 0L20 20M20 0L0 20' stroke='%23A87B52' stroke-width='3.6' opacity='.5'/%3E%3Cpath d='M0 0L20 20M20 0L0 20' stroke='%235A3A22' stroke-width='2.4'/%3E%3Ccircle cx='10' cy='10' r='2.6' fill='%235A3A22'/%3E%3C/g%3E%3C/svg%3E");
+}
+.shape-mf7 :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-mf7); }
+.shape-mf5 :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-mf5); }
+.shape-pointed :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-pointed); }
+.shape-horseshoe :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-horseshoe); }
+.shape-ogee :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-ogee); }
+.shape-round :is(.mf-rim, .mf-lattice, .mf-gold, img) { clip-path: url(#arch-round); }
+.lat-stars .mf-lattice { background-image: var(--lattice-stars); background-size: 22px; }
+.lat-trellis .mf-lattice { background-image: var(--lattice-trellis); background-size: 18px; }

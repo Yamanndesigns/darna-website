@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Montserrat:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202611291420" />
+  <link rel="stylesheet" href="styles.css?v=202611291423" />
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -64,8 +64,13 @@
   <!-- ============ Reusable SVG ornaments ============ -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <!-- Scalloped (multifoil) Moorish arch, scales to any box -->
-      <clipPath id="multifoil" clipPathUnits="objectBoundingBox"><path d="M0 1L0 0.4300L0.0300 0.4300Q-0.0086 0.3312 0.0765 0.2564Q0.0921 0.1532 0.2070 0.1173Q0.2736 0.0300 0.3954 0.0400Q0.5000 -0.0140 0.6046 0.0400Q0.7264 0.0300 0.7930 0.1173Q0.9079 0.1532 0.9235 0.2564Q1.0086 0.3312 0.9700 0.4300L1 0.4300L1 1Z"/></clipPath>
+      <!-- Six Moorish arch shapes for the gallery (scale to any box) -->
+      <clipPath id="arch-mf7" clipPathUnits="objectBoundingBox"><path d="M0 1L0 0.4300L0.0300 0.4300Q-0.0086 0.3312 0.0765 0.2564Q0.0921 0.1532 0.2070 0.1173Q0.2736 0.0300 0.3954 0.0400Q0.5000 -0.0140 0.6046 0.0400Q0.7264 0.0300 0.7930 0.1173Q0.9079 0.1532 0.9235 0.2564Q1.0086 0.3312 0.9700 0.4300L1 0.4300L1 1Z"/></clipPath>
+      <clipPath id="arch-mf5" clipPathUnits="objectBoundingBox"><path d="M0 1L0 0.4300L0.0300 0.4300Q-0.0140 0.2879 0.1198 0.1949Q0.1823 0.0579 0.3548 0.0496Q0.5000 -0.0300 0.6452 0.0496Q0.8177 0.0579 0.8802 0.1949Q1.0140 0.2879 0.9700 0.4300L1 0.4300L1 1Z"/></clipPath>
+      <clipPath id="arch-pointed" clipPathUnits="objectBoundingBox"><path d="M0 1V.44C0 .22 .24 .07 .5 0C.76 .07 1 .22 1 .44V1Z"/></clipPath>
+      <clipPath id="arch-horseshoe" clipPathUnits="objectBoundingBox"><path d="M.07 1V.53C-.02 .47 -.03 .1 .5 .02C1.03 .1 1.02 .47 .93 .53V1Z"/></clipPath>
+      <clipPath id="arch-ogee" clipPathUnits="objectBoundingBox"><path d="M0 1V.46C0 .28 .26 .22 .4 .12Q.5 .05 .5 0Q.5 .05 .6 .12C.74 .22 1 .28 1 .46V1Z"/></clipPath>
+      <clipPath id="arch-round" clipPathUnits="objectBoundingBox"><path d="M0 1V.42A.5 .42 0 0 1 1 .42V1Z"/></clipPath>
       <!-- Hanging Moroccan brass lantern (pierced star metalwork) -->
       <symbol id="lantern" viewBox="0 0 100 290">
       <defs>
@@ -510,18 +515,18 @@
         </div>
 
         <div class="masonry">
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/darna-platter-top.jpg" alt="The Darna Platter" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/interior.jpg" alt="Darna's dining room" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/tea-baklava.jpg" alt="Cardamom tea and baklava" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita on wooden boards" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/lentil-soup.jpg" alt="Lentil soup" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/falafel-plate.jpg" alt="Falafel plate" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-meal.jpg" alt="Shawarma wrap with fries and garlic sauce" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/vegetarian-plate.jpg" alt="Vegetarian plate" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-meal-top.jpg" alt="Shawarma meal with fries" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-mf7 lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/darna-platter-top.jpg" alt="The Darna Platter" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-pointed lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-horseshoe lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/interior.jpg" alt="Darna's dining room" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-ogee lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-mf5 lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/tea-baklava.jpg" alt="Cardamom tea and baklava" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-round lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita on wooden boards" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-mf7 lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-pointed lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/lentil-soup.jpg" alt="Lentil soup" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-horseshoe lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/falafel-plate.jpg" alt="Falafel plate" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-ogee lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-meal.jpg" alt="Shawarma wrap with fries and garlic sauce" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-mf5 lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/vegetarian-plate.jpg" alt="Vegetarian plate" loading="lazy" /></div></div></div></figure>
+          <figure class="tile tile--mf shape-round lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-meal-top.jpg" alt="Shawarma meal with fries" loading="lazy" /></div></div></div></figure>
         </div>
       </div>
     </section>
@@ -652,6 +657,6 @@
     <img alt="" />
   </div>
 
-  <script src="main.js?v=202611291420"></script>
+  <script src="main.js?v=202611291423"></script>
 </body>
 </html>
