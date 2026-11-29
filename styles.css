@@ -675,7 +675,7 @@ a { color: inherit; }
   .hero-visual { width: 74%; margin-left: 18%; }
   .branch { width: 260px; }
   .branch--sprig { width: 210px; }
-  .branch--hero-right { top: auto; bottom: 30%; right: 48px; width: 300px; }
+  .branch--hero-right { top: auto; bottom: 30%; right: 24px; width: 250px; }
   .branch--hero-left { bottom: 48px; width: 260px; }
   .arch--hero-small { left: -26%; }
   .hero-badge { width: 92px; height: 92px; font-size: 14px; right: -12px; }
@@ -829,6 +829,6 @@ a { color: inherit; }
 /* Section labels: words only, no leading/trailing rules */
 .section-label::before, .section-label::after { display: none !important; }
 @media (max-width: 640px) {
-  .branch--menu-left { width: 130px; top: 36px; left: 6px; }
+  .branch--menu-left { width: 130px; top: 36px; left: 14px; }
   .branch--menu-right { width: 230px; right: 6px; bottom: 14px; }
 }
