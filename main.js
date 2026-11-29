@@ -20,7 +20,7 @@ document.documentElement.classList.add('js');
   mobileNav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 
   /* Olive branches slide in from the sides */
-  document.querySelectorAll('.branch:not(.branch--footer)').forEach((b) => {
+  document.querySelectorAll('.branch').forEach((b) => {
     const fromRight = /right|branch--story(\s|$)/.test(b.className.baseVal ?? b.getAttribute('class'));
     b.classList.add(fromRight ? 'from-right' : 'from-left');
   });
