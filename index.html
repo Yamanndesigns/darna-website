@@ -55,8 +55,8 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Montserrat:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202611291436" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Montserrat:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=202611301831" />
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -64,13 +64,6 @@
   <!-- ============ Reusable SVG ornaments ============ -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
-      <!-- Six Moorish arch shapes for the gallery (scale to any box) -->
-      <clipPath id="arch-mf7" clipPathUnits="objectBoundingBox"><path d="M0 1L0 0.4300L0.0300 0.4300Q-0.0086 0.3312 0.0765 0.2564Q0.0921 0.1532 0.2070 0.1173Q0.2736 0.0300 0.3954 0.0400Q0.5000 -0.0140 0.6046 0.0400Q0.7264 0.0300 0.7930 0.1173Q0.9079 0.1532 0.9235 0.2564Q1.0086 0.3312 0.9700 0.4300L1 0.4300L1 1Z"/></clipPath>
-      <clipPath id="arch-mf5" clipPathUnits="objectBoundingBox"><path d="M0 1L0 0.4300L0.0300 0.4300Q-0.0140 0.2879 0.1198 0.1949Q0.1823 0.0579 0.3548 0.0496Q0.5000 -0.0300 0.6452 0.0496Q0.8177 0.0579 0.8802 0.1949Q1.0140 0.2879 0.9700 0.4300L1 0.4300L1 1Z"/></clipPath>
-      <clipPath id="arch-pointed" clipPathUnits="objectBoundingBox"><path d="M0 1V.44C0 .22 .24 .07 .5 0C.76 .07 1 .22 1 .44V1Z"/></clipPath>
-      <clipPath id="arch-horseshoe" clipPathUnits="objectBoundingBox"><path d="M.07 1V.53C-.02 .47 -.03 .1 .5 .02C1.03 .1 1.02 .47 .93 .53V1Z"/></clipPath>
-      <clipPath id="arch-ogee" clipPathUnits="objectBoundingBox"><path d="M0 1V.46C0 .28 .26 .22 .4 .12Q.5 .05 .5 0Q.5 .05 .6 .12C.74 .22 1 .28 1 .46V1Z"/></clipPath>
-      <clipPath id="arch-round" clipPathUnits="objectBoundingBox"><path d="M0 1V.42A.5 .42 0 0 1 1 .42V1Z"/></clipPath>
       <!-- Hanging Moroccan brass lantern (pierced star metalwork) -->
       <symbol id="lantern" viewBox="0 0 100 290">
       <defs>
@@ -103,85 +96,6 @@
       <path d="M31 214Q50 240 69 214Z" fill="url(#brass)"/>
       <path d="M50 232Q57 246 50 262Q43 246 50 232Z" fill="url(#brass)"/><circle cx="50" cy="266" r="2.6" fill="url(#brass)"/>
       </symbol>
-      <!-- Watercolor olive branch: soft sage leaves, plum olives, slightly irregular painted edges -->
-      <filter id="wc" x="-5%" y="-10%" width="110%" height="120%">
-        <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="7" result="n"/>
-        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" result="d"/>
-        <feGaussianBlur in="d" stdDeviation=".35"/>
-      </filter>
-      <linearGradient id="lf-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6B7A55" stop-opacity=".95"/><stop offset="1" stop-color="#8C9A74" stop-opacity=".85"/></linearGradient>
-      <linearGradient id="lf-mid" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8E9C78" stop-opacity=".92"/><stop offset="1" stop-color="#AEB99A" stop-opacity=".85"/></linearGradient>
-      <linearGradient id="lf-sage" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7F8E69" stop-opacity=".9"/><stop offset="1" stop-color="#A3AF8C" stop-opacity=".82"/></linearGradient>
-      <linearGradient id="lf-pale" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#B7C1A4" stop-opacity=".88"/><stop offset="1" stop-color="#D6DBC6" stop-opacity=".8"/></linearGradient>
-      <radialGradient id="olive-fruit" cx=".38" cy=".35" r=".75">
-        <stop offset="0" stop-color="#9C7C8C"/><stop offset=".45" stop-color="#5E4652"/><stop offset="1" stop-color="#2F2329"/>
-      </radialGradient>
-<symbol id="branch" viewBox="0 -20 620 340">
-      <g filter="url(#wc)">
-      <path d="M14.0 40.0C150.0 60.0 320.0 120.0 546.0 236.0" fill="none" stroke="#8E7F5C" stroke-width="3.6" stroke-linecap="round" opacity=".8"/>
-      <path d="M14.0 40.0C150.0 60.0 320.0 120.0 546.0 236.0" fill="none" stroke="#CDBF9C" stroke-width="1.1" stroke-linecap="round" opacity=".7" transform="translate(0 -1)"/>
-      <g transform="translate(30.5 42.6) rotate(-20.5)"><path d="M0 0C15.4 -13.3 47.6 -14.5 70.0 -5.0Q35.0 -2.8 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C15.4 10.7 47.6 6.9 70.0 -5.0Q35.0 -2.8 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q35.0 -2.8 67.0 -4.8" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(47.3 45.6) rotate(50.6)"><path d="M0 0C20.2 -13.1 62.6 -8.6 92.0 6.0Q46.0 3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C20.2 14.7 62.6 16.2 92.0 6.0Q46.0 3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q46.0 3.3 89.0 5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(77.6 51.8) rotate(-29.6)"><path d="M0 0C22.9 -16.8 70.7 -19.2 104.0 -8.0Q52.0 -4.4 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C22.9 12.8 70.7 7.2 104.0 -8.0Q52.0 -4.4 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q52.0 -4.4 101.0 -7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(99.9 56.9) rotate(61.7)"><path d="M0 0C24.6 -14.1 76.2 -7.4 112.0 10.0Q56.0 5.5 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C24.6 17.3 76.2 20.6 112.0 10.0Q56.0 5.5 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q56.0 5.5 109.0 9.5" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(136.7 66.6) rotate(-20.4)"><path d="M0 0C21.1 -15.4 65.3 -16.9 96.0 -6.0Q48.0 -3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C21.1 12.3 65.3 7.8 96.0 -6.0Q48.0 -3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q48.0 -3.3 93.0 -5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(165.4 74.9) rotate(68.9)"><path d="M0 0C26.0 -14.5 80.2 -8.8 118.0 8.0Q59.0 4.4 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C26.0 16.9 80.2 19.2 118.0 8.0Q59.0 4.4 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q59.0 4.4 115.0 7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(199.9 85.9) rotate(-21.7)"><path d="M0 0C23.8 -17.2 73.4 -20.6 108.0 -10.0Q54.0 -5.5 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C23.8 12.4 73.4 5.8 108.0 -10.0Q54.0 -5.5 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q54.0 -5.5 105.0 -9.5" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(230.6 96.4) rotate(77.5)"><path d="M0 0C22.0 -13.1 68.0 -8.6 100.0 6.0Q50.0 3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C22.0 14.7 68.0 16.2 100.0 6.0Q50.0 3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q50.0 3.3 97.0 5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(272.9 112.0) rotate(-17.1)"><path d="M0 0C24.6 -17.8 76.2 -20.0 112.0 -8.0Q56.0 -4.4 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C24.6 13.7 76.2 8.0 112.0 -8.0Q56.0 -4.4 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q56.0 -4.4 109.0 -7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(305.8 124.9) rotate(71.9)"><path d="M0 0C23.3 -13.2 72.1 -6.6 106.0 10.0Q53.0 5.5 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C23.3 16.4 72.1 19.8 106.0 10.0Q53.0 5.5 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q53.0 5.5 103.0 9.5" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(345.5 141.3) rotate(-21.0)"><path d="M0 0C20.7 -15.4 63.9 -16.9 94.0 -6.0Q47.0 -3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C20.7 12.3 63.9 7.8 94.0 -6.0Q47.0 -3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q47.0 -3.3 91.0 -5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(380.7 156.6) rotate(79.9)"><path d="M0 0C24.2 -13.6 74.8 -8.0 110.0 8.0Q55.0 4.4 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C24.2 16.0 74.8 18.4 110.0 8.0Q55.0 4.4 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q55.0 4.4 107.0 7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(423.1 175.8) rotate(-15.1)"><path d="M0 0C18.5 -14.5 57.1 -16.1 84.0 -6.0Q42.0 -3.3 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C18.5 11.4 57.1 7.0 84.0 -6.0Q42.0 -3.3 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q42.0 -3.3 81.0 -5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(460.7 193.6) rotate(75.7)"><path d="M0 0C19.8 -12.1 61.2 -7.7 90.0 6.0Q45.0 3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C19.8 13.8 61.2 15.4 90.0 6.0Q45.0 3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q45.0 3.3 87.0 5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(499.4 212.5) rotate(-7.6)"><path d="M0 0C15.4 -12.2 47.6 -13.0 70.0 -4.0Q35.0 -2.2 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C15.4 10.0 47.6 6.8 70.0 -4.0Q35.0 -2.2 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q35.0 -2.2 67.0 -3.8" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(535.9 230.8) rotate(27.0)"><path d="M0 0C13.6 -9.8 42.2 -7.2 62.0 3.0Q31.0 1.7 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C13.6 10.5 42.2 10.9 62.0 3.0Q31.0 1.7 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q31.0 1.7 59.0 2.8" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <path d="M122.7 62.8Q123.6 92.5 124.8 101.5" fill="none" stroke="#8E7F5C" stroke-width="1.4"/>
-      <g transform="rotate(62 128.7 116.8)">
-      <ellipse cx="128.7" cy="116.8" rx="26.0" ry="19.0" fill="url(#olive-fruit)"/>
-      <ellipse cx="137.8" cy="124.3" rx="11.7" ry="5.7" fill="#B99AAE" opacity=".25"/>
-      <ellipse cx="119.6" cy="108.8" rx="7.3" ry="3.0" fill="#fff" opacity=".42"/>
-      </g>
-      <path d="M246.2 102.0Q245.3 133.9 236.1 144.0" fill="none" stroke="#8E7F5C" stroke-width="1.4"/>
-      <g transform="rotate(76 240.2 160.0)">
-      <ellipse cx="240.2" cy="160.0" rx="28.0" ry="20.0" fill="url(#olive-fruit)"/>
-      <ellipse cx="250.1" cy="168.0" rx="12.6" ry="6.0" fill="#B99AAE" opacity=".25"/>
-      <ellipse cx="230.4" cy="151.6" rx="7.8" ry="3.2" fill="#fff" opacity=".42"/>
-      </g>
-      <path d="M368.8 151.4Q370.9 178.9 379.1 187.0" fill="none" stroke="#8E7F5C" stroke-width="1.4"/>
-      <g transform="rotate(52 382.8 201.4)">
-      <ellipse cx="382.8" cy="201.4" rx="25.0" ry="18.0" fill="url(#olive-fruit)"/>
-      <ellipse cx="391.6" cy="208.6" rx="11.2" ry="5.4" fill="#B99AAE" opacity=".25"/>
-      <ellipse cx="374.1" cy="193.8" rx="7.0" ry="2.9" fill="#fff" opacity=".42"/>
-      </g>
-      </g></symbol>
-      <symbol id="branch-sprig" viewBox="0 -20 440 340">
-      <g filter="url(#wc)">
-      <path d="M10.0 30.0C120.0 40.0 230.0 120.0 360.0 250.0" fill="none" stroke="#8E7F5C" stroke-width="3.6" stroke-linecap="round" opacity=".8"/>
-      <path d="M10.0 30.0C120.0 40.0 230.0 120.0 360.0 250.0" fill="none" stroke="#CDBF9C" stroke-width="1.1" stroke-linecap="round" opacity=".7" transform="translate(0 -1)"/>
-      <g transform="translate(29.8 32.6) rotate(-26.5)"><path d="M0 0C17.6 -14.5 54.4 -16.1 80.0 -6.0Q40.0 -3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C17.6 11.4 54.4 7.0 80.0 -6.0Q40.0 -3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q40.0 -3.3 77.0 -5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(49.6 36.6) rotate(59.5)"><path d="M0 0C21.1 -12.7 65.3 -7.2 96.0 8.0Q48.0 4.4 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C21.1 15.1 65.3 17.6 96.0 8.0Q48.0 4.4 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q48.0 4.4 93.0 7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(82.8 46.6) rotate(-20.3)"><path d="M0 0C22.9 -16.8 70.7 -19.2 104.0 -8.0Q52.0 -4.4 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C22.9 12.8 70.7 7.2 104.0 -8.0Q52.0 -4.4 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q52.0 -4.4 101.0 -7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(109.5 57.4) rotate(78.2)"><path d="M0 0C24.2 -13.6 74.8 -8.0 110.0 8.0Q55.0 4.4 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C24.2 16.0 74.8 18.4 110.0 8.0Q55.0 4.4 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q55.0 4.4 107.0 7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(150.1 78.2) rotate(-8.1)"><path d="M0 0C21.6 -15.4 66.6 -16.9 98.0 -6.0Q49.0 -3.3 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C21.6 12.3 66.6 7.8 98.0 -6.0Q49.0 -3.3 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q49.0 -3.3 95.0 -5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(184.4 99.6) rotate(83.8)"><path d="M0 0C23.8 -13.2 73.4 -6.6 108.0 10.0Q54.0 5.5 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C23.8 16.4 73.4 19.8 108.0 10.0Q54.0 5.5 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q54.0 5.5 105.0 9.5" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(222.9 127.2) rotate(-4.6)"><path d="M0 0C20.2 -14.5 62.6 -16.1 92.0 -6.0Q46.0 -3.3 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C20.2 11.4 62.6 7.0 92.0 -6.0Q46.0 -3.3 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q46.0 -3.3 89.0 -5.7" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(262.3 159.1) rotate(92.3)"><path d="M0 0C21.1 -12.7 65.3 -7.2 96.0 8.0Q48.0 4.4 0 0Z" fill="url(#lf-dark)"/><path d="M0 0C21.1 15.1 65.3 17.6 96.0 8.0Q48.0 4.4 0 0Z" fill="url(#lf-mid)"/><path d="M1 0Q48.0 4.4 93.0 7.6" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(302.8 194.9) rotate(6.6)"><path d="M0 0C16.7 -13.3 51.7 -14.5 76.0 -5.0Q38.0 -2.8 0 0Z" fill="url(#lf-sage)"/><path d="M0 0C16.7 10.7 51.7 6.9 76.0 -5.0Q38.0 -2.8 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q38.0 -2.8 73.0 -4.8" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <g transform="translate(348.4 238.4) rotate(44.6)"><path d="M0 0C13.2 -9.8 40.8 -7.2 60.0 3.0Q30.0 1.7 0 0Z" fill="url(#lf-mid)"/><path d="M0 0C13.2 10.5 40.8 10.9 60.0 3.0Q30.0 1.7 0 0Z" fill="url(#lf-pale)"/><path d="M1 0Q30.0 1.7 57.0 2.8" fill="none" stroke="#EEF0E2" stroke-width=".8" opacity=".6"/></g>
-      <path d="M129.7 67.1Q131.2 95.7 135.7 103.1" fill="none" stroke="#8E7F5C" stroke-width="1.4"/>
-      <g transform="rotate(66 139.7 119.1)">
-      <ellipse cx="139.7" cy="119.1" rx="27.0" ry="20.0" fill="url(#olive-fruit)"/>
-      <ellipse cx="149.2" cy="127.1" rx="12.2" ry="6.0" fill="#B99AAE" opacity=".25"/>
-      <ellipse cx="130.3" cy="110.7" rx="7.6" ry="3.2" fill="#fff" opacity=".42"/>
-      </g>
-      <path d="M212.3 119.3Q211.1 146.8 200.7 154.9" fill="none" stroke="#8E7F5C" stroke-width="1.4"/>
-      <g transform="rotate(40 204.3 169.3)">
-      <ellipse cx="204.3" cy="169.3" rx="24.0" ry="18.0" fill="url(#olive-fruit)"/>
-      <ellipse cx="212.7" cy="176.5" rx="10.8" ry="5.4" fill="#B99AAE" opacity=".25"/>
-      <ellipse cx="195.9" cy="161.7" rx="6.7" ry="2.9" fill="#fff" opacity=".42"/>
-      </g>
-      </g></symbol>
 
       <!-- Eight-point star (khatam) -->
       <symbol id="star" viewBox="0 0 40 40">
@@ -234,9 +148,6 @@
     <section class="hero">
       <div class="hero-pattern" aria-hidden="true"></div>
 
-      <svg class="branch branch--hero-left" aria-hidden="true"><use href="#branch"/></svg>
-      <svg class="branch branch--hero-right" aria-hidden="true"><use href="#branch"/></svg>
-
       <div class="hero-inner">
         <div class="hero-copy">
           <p class="eyebrow reveal">Welcome home <span class="eyebrow-dot">·</span> 100% Halal</p>
@@ -255,14 +166,14 @@
         </div>
 
         <div class="hero-visual reveal">
-          <div class="arch arch--hero lattice">
+          <div class="frame frame--hero">
             <img src="images/darna-platter-top.jpg" alt="The Darna Platter from above: chicken and beef shawarma, hummus, falafel, salad, fries and pita on a wooden board" fetchpriority="high" />
           </div>
           <div class="hero-badge">
             <svg><use href="#star"/></svg>
             <span>100%<br/>Halal</span>
           </div>
-          <div class="arch arch--hero-small lattice">
+          <div class="frame frame--small">
             <img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" />
           </div>
         </div>
@@ -295,15 +206,13 @@
 
     <!-- ============ Story ============ -->
     <section class="story section" id="story">
-      <svg class="branch branch--sprig branch--story-left" aria-hidden="true"><use href="#branch-sprig"/></svg>
-      <svg class="branch branch--story" aria-hidden="true"><use href="#branch"/></svg>
 
       <div class="container story-grid">
         <div class="story-visual reveal">
-          <div class="arch arch--tall lattice">
-            <img src="images/interior.jpg" alt="Inside Darna: whitewashed brick wall, rustic wooden shutters and hanging brass lanterns" loading="lazy" />
+          <div class="frame frame--tall">
+            <img src="images/vegetarian-plate.jpg" alt="Hummus with olive oil, dolma, falafel, fresh salad and warm pita on a wooden board" loading="lazy" />
           </div>
-          <div class="arch arch--inset lattice">
+          <div class="frame frame--inset">
             <img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" />
           </div>
         </div>
@@ -311,8 +220,7 @@
         <div class="story-copy">
           <p class="section-label reveal"><span>Our Story</span></p>
           <h2 class="section-title reveal">
-            <span lang="ar" class="title-ar">دارنا</span>
-            means <em>“our home.”</em>
+            Darna means <em>“our home.”</em>
           </h2>
           <!-- Story text written by Ghadeer -->
           <p class="story-lead reveal">
@@ -334,8 +242,7 @@
           </p>
 
           <blockquote class="story-quote reveal">
-            <span lang="ar">أهلاً بكم في دارنا</span>
-            <cite>Welcome to Darna. Welcome home.</cite>
+            <span class="story-quote-line">Welcome to Darna. Welcome home.</span>
             <span class="signature">— Ghadeer</span>
           </blockquote>
 
@@ -350,7 +257,6 @@
 
     <!-- ============ Signatures ============ -->
     <section class="signatures section">
-      <svg class="branch branch--sprig branch--sig-left" aria-hidden="true"><use href="#branch-sprig"/></svg>
       <div class="container">
         <div class="section-head center">
           <p class="section-label reveal"><span>From Our Kitchen</span></p>
@@ -359,22 +265,22 @@
 
         <div class="sig-grid">
           <article class="sig-card reveal">
-            <div class="arch lattice"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate over rice with salad and garlic sauce" loading="lazy" /></div>
+            <div class="frame frame--card"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate over rice with salad and garlic sauce" loading="lazy" /></div>
             <h3>Chicken Shawarma Plate</h3>
             <p>Marinated, shaved chicken over fragrant rice with fresh salad and toum.</p>
           </article>
           <article class="sig-card reveal">
-            <div class="arch lattice"><img src="images/falafel-plate.jpg" alt="Falafel plate with hummus, salad and tahini drizzle" loading="lazy" /></div>
+            <div class="frame frame--card"><img src="images/falafel-plate.jpg" alt="Falafel plate with hummus, salad and tahini drizzle" loading="lazy" /></div>
             <h3>Falafel Plate</h3>
             <p>Crisp, herb-green falafel with hummus, salad and a tahini drizzle.</p>
           </article>
           <article class="sig-card reveal">
-            <div class="arch lattice"><img src="images/shawarma-meal.jpg" alt="Grilled shawarma wrap cut in half with fries and garlic sauce" loading="lazy" /></div>
+            <div class="frame frame--card"><img src="images/shawarma-meal.jpg" alt="Grilled shawarma wrap cut in half with fries and garlic sauce" loading="lazy" /></div>
             <h3>Shawarma Meal</h3>
             <p>Our grilled wrap, pressed golden, with fries and creamy garlic sauce.</p>
           </article>
           <article class="sig-card reveal">
-            <div class="arch lattice"><img src="images/lentil-soup.jpg" alt="Bowl of lentil soup with pita" loading="lazy" /></div>
+            <div class="frame frame--card"><img src="images/lentil-soup.jpg" alt="Bowl of lentil soup with pita" loading="lazy" /></div>
             <h3>Lentil Soup</h3>
             <p>Velvety red lentils, gently spiced — comfort in a bowl, with warm pita.</p>
           </article>
@@ -385,8 +291,6 @@
     <!-- ============ Menu ============ -->
     <section class="menu section" id="menu">
       <div class="menu-bg" aria-hidden="true"></div>
-      <svg class="branch branch--menu-left" aria-hidden="true"><use href="#branch"/></svg>
-      <svg class="branch branch--menu-right" aria-hidden="true"><use href="#branch"/></svg>
 
       <div class="container">
         <div class="menu-card reveal">
@@ -407,7 +311,7 @@
 
           <!-- Specials -->
           <div class="menu-panel" role="tabpanel" id="m-special" aria-labelledby="t-special">
-            <div class="menu-panel-visual"><div class="arch lattice"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita served on wooden boards" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita served on wooden boards" loading="lazy" /></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">House Specials</h3>
               <div class="item"><div class="item-row"><span class="item-name">Darna Platter</span><span class="dots"></span><span class="price">19.99</span></div><p class="item-desc">Chicken &amp; beef shawarma, hummus, falafel, salad, fries and pita — made for sharing.</p></div>
@@ -441,7 +345,7 @@
 
           <!-- Falafel & Salad -->
           <div class="menu-panel" role="tabpanel" id="m-falafel" aria-labelledby="t-falafel" hidden>
-            <div class="menu-panel-visual"><div class="arch lattice"><img src="images/falafel.jpg" alt="A bowl of freshly fried falafel" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/falafel.jpg" alt="A bowl of freshly fried falafel" loading="lazy" /></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Falafel</h3>
               <div class="item"><div class="item-row"><span class="item-name">Falafel <small>5 pieces</small></span><span class="dots"></span><span class="price">7.99</span></div></div>
@@ -455,7 +359,7 @@
 
           <!-- Appetizers -->
           <div class="menu-panel" role="tabpanel" id="m-apps" aria-labelledby="t-apps" hidden>
-            <div class="menu-panel-visual"><div class="arch lattice"><img src="images/vegetarian-plate.jpg" class="crop-bottom" alt="Hummus with olive oil, dolma, falafel, salad and pita" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/vegetarian-plate.jpg" class="crop-bottom" alt="Hummus with olive oil, dolma, falafel, salad and pita" loading="lazy" /></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Appetizers &amp; Sides</h3>
               <div class="item"><div class="item-row"><span class="item-name">Hummus</span><span class="dots"></span><span class="price">5.99</span></div></div>
@@ -472,7 +376,7 @@
 
           <!-- Sweets & Tea -->
           <div class="menu-panel" role="tabpanel" id="m-sweets" aria-labelledby="t-sweets" hidden>
-            <div class="menu-panel-visual"><div class="arch lattice"><img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" /></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Dessert</h3>
               <div class="item"><div class="item-row"><span class="item-name">Baklava</span><span class="dots"></span><span class="price">7.99</span></div></div>
@@ -487,7 +391,7 @@
 
           <!-- Kids -->
           <div class="menu-panel" role="tabpanel" id="m-kids" aria-labelledby="t-kids" hidden>
-            <div class="menu-panel-visual"><div class="arch lattice"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps with garlic sauce" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps with garlic sauce" loading="lazy" /></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Kids Meals</h3>
               <div class="item"><div class="item-row"><span class="item-name">Mini Shawarma</span><span class="dots"></span><span class="price">7.99</span></div></div>
@@ -513,19 +417,19 @@
           <p class="section-intro reveal">Plates from our kitchen and corners of our dining room — tap any photo to see it larger.</p>
         </div>
 
-        <div class="masonry">
-          <figure class="tile tile--mf shape-mf7 lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/darna-platter-top.jpg" alt="The Darna Platter" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-pointed lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-horseshoe lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/interior.jpg" alt="Darna's dining room" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-ogee lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-mf5 lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/tea-baklava.jpg" alt="Cardamom tea and baklava" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-round lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita on wooden boards" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-mf7 lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-pointed lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/lentil-soup.jpg" alt="Lentil soup" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-horseshoe lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/falafel-plate.jpg" alt="Falafel plate" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-ogee lat-circles reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-meal.jpg" alt="Shawarma wrap with fries and garlic sauce" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-mf5 lat-stars reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/vegetarian-plate.jpg" alt="Vegetarian plate" loading="lazy" /></div></div></div></figure>
-          <figure class="tile tile--mf shape-round lat-trellis reveal"><div class="mf-rim"><div class="mf-lattice"><div class="mf-gold"><img src="images/shawarma-meal-top.jpg" alt="Shawarma meal with fries" loading="lazy" /></div></div></div></figure>
+        <div class="mosaic">
+          <figure class="mosaic-tile reveal"><img src="images/darna-platter-top.jpg" alt="The Darna Platter" loading="lazy" /><figcaption>The Darna Platter</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /><figcaption>Falafel, fresh from the fryer</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/catering-box.jpg" alt="Catering box of grilled shawarma wraps with fries and sauces" loading="lazy" /><figcaption>Catering box</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate" loading="lazy" /><figcaption>Chicken Shawarma Plate</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/tea-baklava.jpg" alt="Cardamom tea and baklava" loading="lazy" /><figcaption>Cardamom tea & baklava</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita on wooden boards" loading="lazy" /><figcaption>Falafel, baba ghanoug & dolma</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps" loading="lazy" /><figcaption>Grilled shawarma wraps</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/lentil-soup.jpg" alt="Lentil soup" loading="lazy" /><figcaption>Lentil soup</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/falafel-plate.jpg" alt="Falafel plate" loading="lazy" /><figcaption>Falafel Plate</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/shawarma-meal.jpg" alt="Shawarma wrap with fries and garlic sauce" loading="lazy" /><figcaption>Shawarma Meal</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/vegetarian-plate.jpg" alt="Vegetarian plate" loading="lazy" /><figcaption>Vegetarian Plate</figcaption></figure>
+          <figure class="mosaic-tile reveal"><img src="images/shawarma-meal-top.jpg" alt="Shawarma meal with fries" loading="lazy" /><figcaption>Shawarma with fries</figcaption></figure>
         </div>
       </div>
     </section>
@@ -536,7 +440,7 @@
 
       <div class="container catering-grid">
         <div class="catering-visual reveal">
-          <div class="arch arch--keyhole lattice">
+          <div class="frame frame--cater">
             <img src="images/catering-box.jpg" alt="A catering box of grilled shawarma wrap pieces with fries and dipping sauces" loading="lazy" />
           </div>
         </div>
@@ -574,7 +478,6 @@
 
     <!-- ============ Visit / Contact ============ -->
     <section class="visit section" id="visit">
-      <svg class="branch branch--sprig branch--visit-left" aria-hidden="true"><use href="#branch-sprig"/></svg>
       <div class="visit-callig" aria-hidden="true"></div>
       <div class="container">
         <div class="section-head center">
@@ -630,10 +533,8 @@
 
   <!-- ============ Footer ============ -->
   <footer class="site-footer">
-    <svg class="branch branch--footer-left" aria-hidden="true"><use href="#branch"/></svg>
-    <svg class="branch branch--sprig branch--footer-right" aria-hidden="true"><use href="#branch-sprig"/></svg>
     <div class="container footer-inner">
-      <p class="footer-ar" lang="ar">أهلاً وسهلاً</p>
+      <p class="footer-welcome">Welcome home.</p>
       <a href="#top" class="logo logo--footer" aria-label="Back to top">
         <img class="logo-mark" src="images/logo-mark.png" width="116" height="240" alt="" />
         <span class="logo-text">
@@ -655,6 +556,6 @@
     <img alt="" />
   </div>
 
-  <script src="main.js?v=202611291436"></script>
+  <script src="main.js?v=202611301831"></script>
 </body>
 </html>

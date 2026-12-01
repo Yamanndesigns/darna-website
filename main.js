@@ -19,11 +19,6 @@ document.documentElement.classList.add('js');
   toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
   mobileNav.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
 
-  /* Olive branches slide in from the sides */
-  document.querySelectorAll('.branch').forEach((b) => {
-    const fromRight = /right|branch--story(\s|$)/.test(b.className.baseVal ?? b.getAttribute('class'));
-    b.classList.add(fromRight ? 'from-right' : 'from-left');
-  });
 
   /* Reveal on scroll */
   const io = new IntersectionObserver((entries) => {
@@ -35,7 +30,7 @@ document.documentElement.classList.add('js');
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
 
-  document.querySelectorAll('.reveal, .branch').forEach((el, i) => {
+  document.querySelectorAll('.reveal').forEach((el, i) => {
     // gentle stagger for siblings
     const siblings = el.parentElement ? [...el.parentElement.children].filter(c => c.classList.contains('reveal')) : [];
     const idx = siblings.indexOf(el);
@@ -80,7 +75,7 @@ document.documentElement.classList.add('js');
   const lb = document.querySelector('.lightbox');
   const lbImg = lb.querySelector('img');
   const close = () => { lb.hidden = true; document.body.style.overflow = ''; };
-  document.querySelectorAll('.arcade-cell img, .tile img').forEach((img) => {
+  document.querySelectorAll('.mosaic-tile img').forEach((img) => {
     img.closest('figure').addEventListener('click', () => {
       lbImg.src = img.src; lbImg.alt = img.alt;
       lb.hidden = false; document.body.style.overflow = 'hidden';
