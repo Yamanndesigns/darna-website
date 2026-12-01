@@ -851,3 +851,48 @@ a { color: inherit; }
 .mosaic-tile figcaption { left: 10px; right: 10px; bottom: 10px; border-radius: 0 0 10px 10px; }
 .mosaic-tile:hover img { transform: none; filter: saturate(1) contrast(1.06) brightness(1.05); }
 @media (max-width: 640px) { .mosaic-tile { padding: 7px; background-size: 14px; } .mosaic-tile figcaption { left: 7px; right: 7px; bottom: 7px; } .mosaic-tile::after { inset: 15px; } }
+
+/* ==========================================================
+   CHOSEN DESIGN — carved plaster scalloped arch (Alhambra style)
+   Every photo: carved cream plaster band → brass edge → thin plaster
+   line → photo, each layer cut to the same seven-lobed arch.
+   ========================================================== */
+:root {
+  --plaster: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' fill='%23F3EADA'/%3E%3Cg fill='none' stroke-width='1.2'%3E%3Cg stroke='%23CDB58C'%3E%3Cpath d='M15 4l3.2 7.8L26 15l-7.8 3.2L15 26l-3.2-7.8L4 15l7.8-3.2z'/%3E%3Ccircle cx='15' cy='15' r='3'/%3E%3Cpath d='M0 0l6 6M30 0l-6 6M0 30l6-6M30 30l-6-6'/%3E%3C/g%3E%3Cg stroke='%23FFFDF7' transform='translate(.7 .7)'%3E%3Cpath d='M15 4l3.2 7.8L26 15l-7.8 3.2L15 26l-3.2-7.8L4 15l7.8-3.2z'/%3E%3Ccircle cx='15' cy='15' r='3'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  --brass: #C9A55C;
+}
+.frame, .mosaic-tile {
+  --bw: 16px;
+  padding: var(--bw) !important;
+  background: #F3EADA var(--plaster) 0 0 / 28px repeat !important;
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+  clip-path: url(#scallop);
+}
+.frame::before, .frame::after, .mosaic-tile::after { display: none !important; }
+.sc-brass, .sc-line { width: 100%; height: 100%; clip-path: url(#scallop); }
+.sc-brass { padding: 3px; background: linear-gradient(160deg, #E6CB8B, var(--brass) 50%, #8E6D2F); }
+.sc-line { padding: 2px; background: #CDB58C; }
+.frame img, .mosaic-tile img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+  clip-path: url(#scallop);
+  border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+}
+.frame--hero { --bw: 20px; }
+.frame--tall, .frame--cater { --bw: 18px; }
+.frame--card { --bw: 13px; }
+.frame--small, .frame--inset { --bw: 10px; }
+.mosaic-tile { --bw: 12px; }
+/* soft shadow from the parent so the arch outline casts it */
+.hero-visual, .story-visual, .menu-panel-visual, .catering-visual, .sig-card .frame, .mosaic {
+  filter: drop-shadow(0 22px 22px rgba(60, 40, 20, .22));
+}
+.sig-card .frame { filter: none; }
+.sig-grid { filter: drop-shadow(0 18px 18px rgba(60, 40, 20, .18)); }
+/* gallery: captions sit on the photo's straight lower part */
+.mosaic-tile figcaption { left: calc(var(--bw) + 5px); right: calc(var(--bw) + 5px); bottom: calc(var(--bw) + 5px); border-radius: 0; }
+.mosaic-tile:hover img { transform: none; }
+@media (max-width: 640px) {
+  .frame, .mosaic-tile { --bw: 11px; background-size: 22px !important; }
+  .frame--small, .frame--inset { --bw: 7px; }
+  .mosaic-tile { --bw: 8px; }
+}

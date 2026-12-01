@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Montserrat:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202611301836" />
+  <link rel="stylesheet" href="styles.css?v=202612011037" />
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -64,6 +64,8 @@
   <!-- ============ Reusable SVG ornaments ============ -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
+      <!-- Scalloped (multifoil) arch used for every photo -->
+      <clipPath id="scallop" clipPathUnits="objectBoundingBox"><path d="M0 1L0 0.4300L0.0300 0.4300Q-0.0086 0.3312 0.0765 0.2564Q0.0921 0.1532 0.2070 0.1173Q0.2736 0.0300 0.3954 0.0400Q0.5000 -0.0140 0.6046 0.0400Q0.7264 0.0300 0.7930 0.1173Q0.9079 0.1532 0.9235 0.2564Q1.0086 0.3312 0.9700 0.4300L1 0.4300L1 1Z"/></clipPath>
 
       <!-- Eight-point star (khatam) -->
       <symbol id="star" viewBox="0 0 40 40">
@@ -135,14 +137,14 @@
 
         <div class="hero-visual reveal">
           <div class="frame frame--hero">
-            <img src="images/darna-platter-top.jpg" alt="The Darna Platter from above: chicken and beef shawarma, hummus, falafel, salad, fries and pita on a wooden board" fetchpriority="high" />
+            <div class="sc-brass"><div class="sc-line"><img src="images/darna-platter-top.jpg" alt="The Darna Platter from above: chicken and beef shawarma, hummus, falafel, salad, fries and pita on a wooden board" fetchpriority="high" /></div></div>
           </div>
           <div class="hero-badge">
             <svg><use href="#star"/></svg>
             <span>100%<br/>Halal</span>
           </div>
           <div class="frame frame--small">
-            <img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" />
+            <div class="sc-brass"><div class="sc-line"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /></div></div>
           </div>
         </div>
       </div>
@@ -178,10 +180,10 @@
       <div class="container story-grid">
         <div class="story-visual reveal">
           <div class="frame frame--tall">
-            <img src="images/vegetarian-plate.jpg" alt="Hummus with olive oil, dolma, falafel, fresh salad and warm pita on a wooden board" loading="lazy" />
+            <div class="sc-brass"><div class="sc-line"><img src="images/vegetarian-plate.jpg" alt="Hummus with olive oil, dolma, falafel, fresh salad and warm pita on a wooden board" loading="lazy" /></div></div>
           </div>
           <div class="frame frame--inset">
-            <img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" />
+            <div class="sc-brass"><div class="sc-line"><img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" /></div></div>
           </div>
         </div>
 
@@ -233,22 +235,22 @@
 
         <div class="sig-grid">
           <article class="sig-card reveal">
-            <div class="frame frame--card"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate over rice with salad and garlic sauce" loading="lazy" /></div>
+            <div class="frame frame--card"><div class="sc-brass"><div class="sc-line"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate over rice with salad and garlic sauce" loading="lazy" /></div></div></div>
             <h3>Chicken Shawarma Plate</h3>
             <p>Marinated, shaved chicken over fragrant rice with fresh salad and toum.</p>
           </article>
           <article class="sig-card reveal">
-            <div class="frame frame--card"><img src="images/falafel-plate.jpg" alt="Falafel plate with hummus, salad and tahini drizzle" loading="lazy" /></div>
+            <div class="frame frame--card"><div class="sc-brass"><div class="sc-line"><img src="images/falafel-plate.jpg" alt="Falafel plate with hummus, salad and tahini drizzle" loading="lazy" /></div></div></div>
             <h3>Falafel Plate</h3>
             <p>Crisp, herb-green falafel with hummus, salad and a tahini drizzle.</p>
           </article>
           <article class="sig-card reveal">
-            <div class="frame frame--card"><img src="images/shawarma-meal.jpg" alt="Grilled shawarma wrap cut in half with fries and garlic sauce" loading="lazy" /></div>
+            <div class="frame frame--card"><div class="sc-brass"><div class="sc-line"><img src="images/shawarma-meal.jpg" alt="Grilled shawarma wrap cut in half with fries and garlic sauce" loading="lazy" /></div></div></div>
             <h3>Shawarma Meal</h3>
             <p>Our grilled wrap, pressed golden, with fries and creamy garlic sauce.</p>
           </article>
           <article class="sig-card reveal">
-            <div class="frame frame--card"><img src="images/lentil-soup.jpg" alt="Bowl of lentil soup with pita" loading="lazy" /></div>
+            <div class="frame frame--card"><div class="sc-brass"><div class="sc-line"><img src="images/lentil-soup.jpg" alt="Bowl of lentil soup with pita" loading="lazy" /></div></div></div>
             <h3>Lentil Soup</h3>
             <p>Velvety red lentils, gently spiced — comfort in a bowl, with warm pita.</p>
           </article>
@@ -279,7 +281,7 @@
 
           <!-- Specials -->
           <div class="menu-panel" role="tabpanel" id="m-special" aria-labelledby="t-special">
-            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita served on wooden boards" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><div class="sc-brass"><div class="sc-line"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita served on wooden boards" loading="lazy" /></div></div></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">House Specials</h3>
               <div class="item"><div class="item-row"><span class="item-name">Darna Platter</span><span class="dots"></span><span class="price">19.99</span></div><p class="item-desc">Chicken &amp; beef shawarma, hummus, falafel, salad, fries and pita — made for sharing.</p></div>
@@ -313,7 +315,7 @@
 
           <!-- Falafel & Salad -->
           <div class="menu-panel" role="tabpanel" id="m-falafel" aria-labelledby="t-falafel" hidden>
-            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/falafel.jpg" alt="A bowl of freshly fried falafel" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><div class="sc-brass"><div class="sc-line"><img src="images/falafel.jpg" alt="A bowl of freshly fried falafel" loading="lazy" /></div></div></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Falafel</h3>
               <div class="item"><div class="item-row"><span class="item-name">Falafel <small>5 pieces</small></span><span class="dots"></span><span class="price">7.99</span></div></div>
@@ -327,7 +329,7 @@
 
           <!-- Appetizers -->
           <div class="menu-panel" role="tabpanel" id="m-apps" aria-labelledby="t-apps" hidden>
-            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/vegetarian-plate.jpg" class="crop-bottom" alt="Hummus with olive oil, dolma, falafel, salad and pita" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><div class="sc-brass"><div class="sc-line"><img src="images/vegetarian-plate.jpg" class="crop-bottom" alt="Hummus with olive oil, dolma, falafel, salad and pita" loading="lazy" /></div></div></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Appetizers &amp; Sides</h3>
               <div class="item"><div class="item-row"><span class="item-name">Hummus</span><span class="dots"></span><span class="price">5.99</span></div></div>
@@ -344,7 +346,7 @@
 
           <!-- Sweets & Tea -->
           <div class="menu-panel" role="tabpanel" id="m-sweets" aria-labelledby="t-sweets" hidden>
-            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><div class="sc-brass"><div class="sc-line"><img src="images/tea-baklava.jpg" alt="Cardamom tea in patterned glasses with a piece of baklava" loading="lazy" /></div></div></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Dessert</h3>
               <div class="item"><div class="item-row"><span class="item-name">Baklava</span><span class="dots"></span><span class="price">7.99</span></div></div>
@@ -359,7 +361,7 @@
 
           <!-- Kids -->
           <div class="menu-panel" role="tabpanel" id="m-kids" aria-labelledby="t-kids" hidden>
-            <div class="menu-panel-visual"><div class="frame frame--menu"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps with garlic sauce" loading="lazy" /></div></div>
+            <div class="menu-panel-visual"><div class="frame frame--menu"><div class="sc-brass"><div class="sc-line"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps with garlic sauce" loading="lazy" /></div></div></div></div>
             <div class="menu-list">
               <h3 class="menu-cat">Kids Meals</h3>
               <div class="item"><div class="item-row"><span class="item-name">Mini Shawarma</span><span class="dots"></span><span class="price">7.99</span></div></div>
@@ -384,18 +386,18 @@
         </div>
 
         <div class="mosaic">
-          <figure class="mosaic-tile reveal"><img src="images/darna-platter-top.jpg" alt="The Darna Platter" loading="lazy" /><figcaption>The Darna Platter</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /><figcaption>Falafel, fresh from the fryer</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/catering-box.jpg" alt="Catering box of grilled shawarma wraps with fries and sauces" loading="lazy" /><figcaption>Catering box</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate" loading="lazy" /><figcaption>Chicken Shawarma Plate</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/tea-baklava.jpg" alt="Cardamom tea and baklava" loading="lazy" /><figcaption>Cardamom tea & baklava</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita on wooden boards" loading="lazy" /><figcaption>Falafel, baba ghanoug & dolma</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps" loading="lazy" /><figcaption>Grilled shawarma wraps</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/lentil-soup.jpg" alt="Lentil soup" loading="lazy" /><figcaption>Lentil soup</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/falafel-plate.jpg" alt="Falafel plate" loading="lazy" /><figcaption>Falafel Plate</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/shawarma-meal.jpg" alt="Shawarma wrap with fries and garlic sauce" loading="lazy" /><figcaption>Shawarma Meal</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/vegetarian-plate.jpg" alt="Vegetarian plate" loading="lazy" /><figcaption>Vegetarian Plate</figcaption></figure>
-          <figure class="mosaic-tile reveal"><img src="images/shawarma-meal-top.jpg" alt="Shawarma meal with fries" loading="lazy" /><figcaption>Shawarma with fries</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/darna-platter-top.jpg" alt="The Darna Platter" loading="lazy" /></div></div><figcaption>The Darna Platter</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/falafel.jpg" alt="Freshly fried falafel" loading="lazy" /></div></div><figcaption>Falafel, fresh from the fryer</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/catering-box.jpg" alt="Catering box of grilled shawarma wraps with fries and sauces" loading="lazy" /></div></div><figcaption>Catering box</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/chicken-plate.jpg" alt="Chicken shawarma plate" loading="lazy" /></div></div><figcaption>Chicken Shawarma Plate</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/tea-baklava.jpg" alt="Cardamom tea and baklava" loading="lazy" /></div></div><figcaption>Cardamom tea & baklava</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/mezze-boards.jpg" alt="Falafel, baba ghanoug, dolma and pita on wooden boards" loading="lazy" /></div></div><figcaption>Falafel, baba ghanoug & dolma</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/shawarma-wraps.jpg" alt="Grilled shawarma wraps" loading="lazy" /></div></div><figcaption>Grilled shawarma wraps</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/lentil-soup.jpg" alt="Lentil soup" loading="lazy" /></div></div><figcaption>Lentil soup</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/falafel-plate.jpg" alt="Falafel plate" loading="lazy" /></div></div><figcaption>Falafel Plate</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/shawarma-meal.jpg" alt="Shawarma wrap with fries and garlic sauce" loading="lazy" /></div></div><figcaption>Shawarma Meal</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/vegetarian-plate.jpg" alt="Vegetarian plate" loading="lazy" /></div></div><figcaption>Vegetarian Plate</figcaption></figure>
+          <figure class="mosaic-tile reveal"><div class="sc-brass"><div class="sc-line"><img src="images/shawarma-meal-top.jpg" alt="Shawarma meal with fries" loading="lazy" /></div></div><figcaption>Shawarma with fries</figcaption></figure>
         </div>
       </div>
     </section>
@@ -407,7 +409,7 @@
       <div class="container catering-grid">
         <div class="catering-visual reveal">
           <div class="frame frame--cater">
-            <img src="images/catering-box.jpg" alt="A catering box of grilled shawarma wrap pieces with fries and dipping sauces" loading="lazy" />
+            <div class="sc-brass"><div class="sc-line"><img src="images/catering-box.jpg" alt="A catering box of grilled shawarma wrap pieces with fries and dipping sauces" loading="lazy" /></div></div>
           </div>
         </div>
 
@@ -522,6 +524,6 @@
     <img alt="" />
   </div>
 
-  <script src="main.js?v=202611301836"></script>
+  <script src="main.js?v=202612011037"></script>
 </body>
 </html>
