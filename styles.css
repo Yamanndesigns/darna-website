@@ -668,33 +668,11 @@ a { color: inherit; }
   .arch--hero-small { bottom: -4%; }
 }
 
-/* Hanging Moroccan lanterns: hung from the top of the gallery, aligned with the
-   photo grid's outer edges, with the heading centred between them. */
-.gallery { --lw: clamp(64px, 7vw, 108px); --pad: clamp(88px, 12vw, 160px); }
-.lantern {
-  position: absolute; z-index: 1; top: calc(-1 * var(--pad));
-  width: var(--lw); aspect-ratio: 100 / 290; height: auto;
-  transform-origin: 50% 0; animation: sway 7s ease-in-out infinite;
-  filter: drop-shadow(0 10px 16px rgba(90, 58, 34, .25));
-  pointer-events: none;
-}
-.lantern--left { left: var(--gutter); }
-.lantern--right { right: var(--gutter); animation-delay: -3.5s; }
-@keyframes sway { 0%, 100% { transform: rotate(-1.8deg); } 50% { transform: rotate(1.8deg); } }
-@media (prefers-reduced-motion: reduce) { .lantern { animation: none; } }
-
-.gallery .section-head.split {
-  display: block; text-align: center;
-  padding-inline: calc(var(--lw) + 24px);
-  min-height: calc(var(--lw) * 2.9 - var(--pad));
-}
+/* Gallery heading centred */
+.gallery .section-head.split { display: block; text-align: center; }
 .gallery .section-head .section-label { justify-content: center; }
 .gallery .section-head .section-title { margin-bottom: 18px; }
 .gallery .section-intro { max-width: 440px; margin: 0 auto; }
-@media (max-width: 640px) {
-  .gallery { --lw: 46px; }
-  .gallery .section-head.split { padding-inline: calc(var(--lw) + 10px); }
-}
 
 /* Gallery label without the leading rule */
 .section-label--plain::before { display: none; }
@@ -824,3 +802,52 @@ a { color: inherit; }
   .frame::before { inset: -8px; }
 }
 .footer-welcome { font-family: var(--f-display); font-style: italic; font-weight: 400; font-size: clamp(40px, 6vw, 72px); line-height: 1.1; color: var(--gold-soft); margin: 24px 0 0; }
+
+/* ==========================================================
+   Ornamental border for every photo frame
+   A gilded tile-border band (eight-point stars linked by small
+   lozenges) between two fine gold rules, on warm cream.
+   ========================================================== */
+:root {
+  --border-tile: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'%3E%3Cpath d='M10 3.6l1.9 2.9 3.4-.6-.6 3.4 2.9 1.9-2.9 1.9.6 3.4-3.4-.6L10 18.8l-1.9-2.9-3.4.6.6-3.4-2.9-1.9 2.9-1.9-.6-3.4 3.4.6z' fill='%23B8924A' transform='translate(0 -1.2)'/%3E%3Ccircle cx='10' cy='10' r='1.6' fill='%23F6EEDD'/%3E%3Cpath d='M0 0l2 2-2 2zM20 0l-2 2 2 2zM0 20l2-2-2-2zM20 20l-2-2 2-2z' fill='%23B8924A' opacity='.75'/%3E%3C/svg%3E");
+  --gilt: #A8823F;
+}
+.frame {
+  --bw: 14px;
+  padding: var(--bw);
+  border-radius: calc(var(--r-photo) + var(--bw));
+  background: #F6EEDD var(--border-tile) center / 20px repeat;
+  border: 1.5px solid var(--gilt);
+  box-shadow:
+    inset 0 0 0 3px #F6EEDD, inset 0 0 0 4px rgba(168, 130, 63, .55),
+    0 34px 70px -34px rgba(42, 51, 32, .55);
+}
+.frame::before { display: none; }
+.frame::after { inset: calc(var(--bw) + 10px); }
+.frame img {
+  border-radius: var(--r-photo); border: 0;
+  box-shadow: 0 0 0 3px #F6EEDD, 0 0 0 4.5px var(--gilt);
+}
+.frame--hero { --bw: 22px; --r-photo: 16px; background-size: 22px; }
+.frame--tall { --bw: 20px; --r-photo: 16px; background-size: 22px; }
+.frame--cater { --bw: 20px; --r-photo: 16px; background-size: 22px; }
+.frame--menu { --bw: 18px; --r-photo: 14px; background-size: 20px; }
+.frame--card { --bw: 14px; --r-photo: 12px; background-size: 18px; }
+.frame--small, .frame--inset { --bw: 9px; --r-photo: 10px; background-size: 14px; box-shadow: inset 0 0 0 2px #F6EEDD, inset 0 0 0 3px rgba(168,130,63,.55), 0 24px 50px -24px rgba(42, 51, 32, .6); }
+.frame--small img, .frame--inset img { border: 0; }
+.frame--small::after, .frame--inset::after { inset: calc(var(--bw) + 7px); }
+@media (max-width: 640px) {
+  .frame { --bw: 10px; background-size: 16px; }
+  .frame--small, .frame--inset { --bw: 7px; background-size: 12px; }
+}
+/* gallery tiles get the same ornamental border */
+.mosaic-tile {
+  padding: 10px; border: 1.5px solid var(--gilt); border-radius: 20px;
+  background: #F6EEDD var(--border-tile) center / 18px repeat;
+  box-shadow: inset 0 0 0 2px #F6EEDD, inset 0 0 0 3px rgba(168,130,63,.5), 0 24px 50px -32px rgba(42, 51, 32, .55);
+}
+.mosaic-tile img { border-radius: 10px; box-shadow: 0 0 0 2px #F6EEDD, 0 0 0 3.5px var(--gilt); }
+.mosaic-tile::after { inset: 20px; border-radius: 6px; }
+.mosaic-tile figcaption { left: 10px; right: 10px; bottom: 10px; border-radius: 0 0 10px 10px; }
+.mosaic-tile:hover img { transform: none; filter: saturate(1) contrast(1.06) brightness(1.05); }
+@media (max-width: 640px) { .mosaic-tile { padding: 7px; background-size: 14px; } .mosaic-tile figcaption { left: 7px; right: 7px; bottom: 7px; } .mosaic-tile::after { inset: 15px; } }
