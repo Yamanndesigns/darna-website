@@ -896,3 +896,40 @@ a { color: inherit; }
   .frame--small, .frame--inset { --bw: 7px; }
   .mosaic-tile { --bw: 8px; }
 }
+
+/* ==========================================================
+   HER ARCH — cut straight from her reference picture.
+   The carved plaster, zellige, rosette, gold frame and columns are
+   one image with the opening cut out; each dish sits behind it.
+   ========================================================== */
+.her-arch {
+  position: relative; overflow: hidden;
+  aspect-ratio: 380 / 470 !important;
+  padding: 0 !important; background: #EADBC2 !important;
+  clip-path: none !important; border: 0 !important; border-radius: 0 !important; box-shadow: none !important;
+}
+.her-arch > img.dish {
+  position: absolute; left: 13.5%; top: 34%; width: 71.5%; height: 61.5%;
+  object-fit: cover; clip-path: none !important; filter: saturate(.95) contrast(1.03);
+}
+.her-arch::after {
+  content: "" !important; display: block !important; position: absolute; inset: 0 !important;
+  border: 0 !important; border-radius: 0 !important;
+  background: url("images/arch-frame-top.webp") center / 100% 100% no-repeat !important;
+  pointer-events: none; z-index: 1;
+}
+.her-arch::before { display: none !important; }
+.hero-visual, .story-visual, .menu-panel-visual, .catering-visual, .sig-grid, .mosaic { filter: drop-shadow(0 24px 26px rgba(60, 40, 20, .3)); }
+.frame--card { margin-bottom: 22px; }
+.frame--menu { max-width: 380px; }
+
+/* Gallery: a continuous wall of her arches, four across, like her picture */
+.mosaic { grid-template-columns: repeat(4, 1fr) !important; grid-auto-rows: auto !important; gap: 0 !important; }
+.mosaic-tile:nth-child(n) { grid-area: auto !important; grid-column: auto !important; grid-row: auto !important; }
+.mosaic-tile figcaption {
+  z-index: 2; left: 16% !important; right: 16% !important; bottom: 7% !important;
+  padding: 26px 10px 10px !important; text-align: center; font-size: 18px !important;
+}
+@media (max-width: 1080px) { .mosaic { grid-template-columns: repeat(3, 1fr) !important; } }
+@media (max-width: 640px)  { .mosaic { grid-template-columns: repeat(2, 1fr) !important; } .mosaic-tile figcaption { font-size: 14px !important; padding: 18px 6px 6px !important; } }
+.frame--small.her-arch { width: 34%; bottom: 0; }
