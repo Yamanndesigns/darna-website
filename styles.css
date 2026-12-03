@@ -930,3 +930,8 @@ a { color: inherit; }
   .half-plate img { width: 128px; height: 128px; margin: 6px 0 0 6px; }
   .item.has-photo { min-height: 146px; }
 }
+/* plates sit flat on the card: no shadow, and no gap between stacked plates */
+.half-plate img { box-shadow: 0 0 0 3px rgba(194, 162, 90, .6) !important; }
+.item.has-photo { min-height: 180px; padding-top: 0; padding-bottom: 0; }
+.item.has-photo + .item.has-photo { margin-top: 0; }
+@media (max-width: 640px) { .item.has-photo { min-height: 140px; } }
