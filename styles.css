@@ -896,3 +896,20 @@ a { color: inherit; }
   .frame--small, .frame--inset { --bw: 7px; }
   .mosaic-tile { --bw: 8px; }
 }
+
+/* ---- Menu: half-plate photos beside the dishes that have one (after her reference) ---- */
+.menu-panel:not(:has(.menu-list + .menu-list)) { grid-template-columns: 1fr; max-width: 640px; margin: 0 auto; }
+.item.has-photo { position: relative; padding: 18px 0 18px 104px; min-height: 172px; display: flex; flex-direction: column; justify-content: center; }
+.half-plate {
+  position: absolute; left: 0; top: 50%; transform: translateY(-50%);
+  width: 84px; height: 168px; overflow: hidden;          /* shows the left half of the plate */
+}
+.half-plate img {
+  width: 168px; height: 168px; max-width: none; border-radius: 50%; object-fit: cover;
+  box-shadow: 0 0 0 3px rgba(194, 162, 90, .6), 0 14px 26px -12px rgba(42, 51, 32, .55);
+}
+@media (max-width: 640px) {
+  .item.has-photo { padding-left: 78px; min-height: 132px; }
+  .half-plate { width: 64px; height: 128px; }
+  .half-plate img { width: 128px; height: 128px; }
+}
