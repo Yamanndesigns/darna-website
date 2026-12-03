@@ -995,3 +995,14 @@ a { color: inherit; }
 .frame--hairline img { clip-path: none !important; }
 .frame--hero.frame--hairline img { object-position: center; }
 .frame--small.frame--hairline { padding: 6px !important; }
+
+/* No more scalloped arches: every photo uses the hairline frame (option 1) */
+.frame {
+  clip-path: none !important;
+  padding: 10px !important;
+  background: #FBF6EC !important;
+  border: 1.5px solid #6B4423 !important;
+}
+.frame .sc-brass, .frame .sc-line { clip-path: none !important; padding: 0 !important; background: none !important; }
+.frame img { clip-path: none !important; }
+.frame--small, .frame--inset { padding: 6px !important; }
