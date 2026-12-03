@@ -963,3 +963,8 @@ a { color: inherit; }
 /* small overlapping photos keep just the thin brown outline */
 .frame--small .sc-brass, .frame--inset .sc-brass { padding: 0 !important; background: none !important; }
 .frame--small .sc-line, .frame--inset .sc-line { padding: 0 !important; background: none !important; }
+/* slightly thicker brown lines */
+.frame { padding: 4px !important; }
+.frame .sc-line { padding: 3px !important; }
+.frame--small, .frame--inset { padding: 4.5px !important; }
+.frame--small .sc-line, .frame--inset .sc-line { padding: 0 !important; }
