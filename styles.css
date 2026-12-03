@@ -1006,3 +1006,7 @@ a { color: inherit; }
 .frame .sc-brass, .frame .sc-line { clip-path: none !important; padding: 0 !important; background: none !important; }
 .frame img { clip-path: none !important; }
 .frame--small, .frame--inset { padding: 6px !important; }
+
+/* less empty space around the menu/catering divider */
+#menu.section { padding-bottom: clamp(48px, 5vw, 72px) !important; }
+#catering { padding-top: clamp(48px, 5vw, 72px) !important; }
