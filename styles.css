@@ -920,3 +920,13 @@ a { color: inherit; }
   .menu-list:has(.has-photo) .item { padding-left: 78px; }
   .menu-list:has(.has-photo) .menu-cat { margin-left: 78px; }
 }
+/* half-plates: leave room for the gold rim so the round edge is never clipped,
+   and give every plate the same size and the same slot height */
+.half-plate { width: 90px; height: 180px; }
+.half-plate img { width: 168px; height: 168px; margin: 6px 0 0 6px; display: block; }
+.item.has-photo { min-height: 184px; }
+@media (max-width: 640px) {
+  .half-plate { width: 70px; height: 140px; }
+  .half-plate img { width: 128px; height: 128px; margin: 6px 0 0 6px; }
+  .item.has-photo { min-height: 146px; }
+}
