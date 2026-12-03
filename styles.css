@@ -913,3 +913,10 @@ a { color: inherit; }
   .half-plate { width: 64px; height: 128px; }
   .half-plate img { width: 128px; height: 128px; }
 }
+/* keep every dish name in a list lined up, with or without a photo */
+.menu-list:has(.has-photo) .item { padding-left: 104px; }
+.menu-list:has(.has-photo) .menu-cat { margin-left: 104px; }
+@media (max-width: 640px) {
+  .menu-list:has(.has-photo) .item { padding-left: 78px; }
+  .menu-list:has(.has-photo) .menu-cat { margin-left: 78px; }
+}
