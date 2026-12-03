@@ -1023,3 +1023,13 @@ a { color: inherit; }
 /* catering photo: zoom in on the wraps so less of the carton shows */
 .frame--cater .sc-line { overflow: hidden; }
 .frame--cater img { transform: scale(1.35); transform-origin: 52% 66%; }
+
+/* bigger dish names so the rows beside the plate photos feel full */
+.item-name { font-size: 27px !important; }
+.item-name small { font-size: 13px !important; }
+.item-desc { font-size: 15.5px !important; }
+@media (max-width: 640px) { .item-name { font-size: 23px !important; } .item-desc { font-size: 14.5px !important; } }
+
+/* story sign-off: no vertical line, bolder Ghadeer */
+.story-quote { border-left: 0 !important; padding-left: 0 !important; }
+.signature { font-weight: 700 !important; font-size: 24px !important; color: #8E6D2F !important; }
