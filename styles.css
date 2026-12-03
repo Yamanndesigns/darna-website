@@ -1010,3 +1010,7 @@ a { color: inherit; }
 /* less empty space around the menu/catering divider */
 #menu.section { padding-bottom: clamp(48px, 5vw, 72px) !important; }
 #catering { padding-top: clamp(48px, 5vw, 72px) !important; }
+
+/* Halal badge sits on the top-right corner of the hero photo, off the food */
+.hero-badge { top: -40px !important; right: -40px !important; bottom: auto !important; }
+@media (max-width: 640px) { .hero-badge { top: -28px !important; right: -12px !important; } }
