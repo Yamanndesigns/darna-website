@@ -1014,3 +1014,8 @@ a { color: inherit; }
 /* Halal badge sits on the top-right corner of the hero photo, off the food */
 .hero-badge { top: -40px !important; right: -40px !important; bottom: auto !important; }
 @media (max-width: 640px) { .hero-badge { top: -28px !important; right: -12px !important; } }
+
+/* Our Story photo: frame follows the photo's own shape so nothing is cropped */
+.frame--tall { aspect-ratio: auto !important; height: auto !important; }
+.frame--tall .sc-brass, .frame--tall .sc-line { height: auto !important; }
+.frame--tall img { height: auto !important; object-fit: contain !important; }
