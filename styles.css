@@ -983,3 +983,15 @@ a { color: inherit; }
   background: linear-gradient(rgba(243, 234, 218, .84), rgba(243, 234, 218, .84)), url("images/calligraphy.jpg") center / 260px repeat !important;
   border-block: 4px solid #6B4423;
 }
+
+/* Hero photos: hairline frame (option 1) — one thin walnut line with breathing room, no arch */
+.frame.frame--hairline {
+  clip-path: none !important;
+  padding: 10px !important;
+  background: #FBF6EC !important;
+  border: 1.5px solid #6B4423 !important;
+}
+.frame--hairline .sc-brass, .frame--hairline .sc-line { clip-path: none !important; padding: 0 !important; background: none !important; }
+.frame--hairline img { clip-path: none !important; }
+.frame--hero.frame--hairline img { object-position: center; }
+.frame--small.frame--hairline { padding: 6px !important; }
