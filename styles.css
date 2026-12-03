@@ -1033,3 +1033,7 @@ a { color: inherit; }
 /* story sign-off: no vertical line, bolder Ghadeer */
 .story-quote { border-left: 0 !important; padding-left: 0 !important; }
 .signature { font-weight: 700 !important; font-size: 24px !important; color: #8E6D2F !important; }
+
+/* Appetizers split into two columns; the right column's heading only keeps the rows aligned */
+.menu-cat--spacer { visibility: hidden; }
+@media (max-width: 900px) { .menu-cat--spacer { display: none; } }
