@@ -977,3 +977,9 @@ a { color: inherit; }
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 14'%3E%3Cpath d='M30 1l6 6-6 6-6-6z' fill='none' stroke='%23C2A25A' stroke-width='1.2'/%3E%3Ccircle cx='30' cy='7' r='1.6' fill='%23C2A25A'/%3E%3C/svg%3E") center / 60px 14px no-repeat,
     linear-gradient(90deg, transparent, #C2A25A 25%, #C2A25A 42%, transparent 42%, transparent 58%, #C2A25A 58%, #C2A25A 75%, transparent) center / 100% 1px no-repeat;
 }
+/* divider: calligraphy band matching the arches */
+.section-divider {
+  height: clamp(52px, 6vw, 72px) !important; display: block !important;
+  background: linear-gradient(rgba(243, 234, 218, .84), rgba(243, 234, 218, .84)), url("images/calligraphy.jpg") center / 260px repeat !important;
+  border-block: 4px solid #6B4423;
+}
