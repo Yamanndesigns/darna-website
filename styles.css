@@ -947,3 +947,19 @@ a { color: inherit; }
 }
 .frame .sc-brass, .frame .sc-line { padding: 0 !important; background: none !important; }
 .frame--small, .frame--inset { padding: 3px !important; }
+
+/* Arches: thicker band in cream with the site's calligraphy pattern, faintly, edged in the logo brown */
+.frame { padding: 2.5px !important; }
+.frame .sc-brass {
+  padding: 14px !important;
+  background:
+    linear-gradient(rgba(243, 234, 218, .84), rgba(243, 234, 218, .84)),
+    url("images/calligraphy.jpg") center / 260px repeat !important;
+}
+.frame .sc-line { padding: 2px !important; background: linear-gradient(160deg, #8A5E34, #6B4423 55%, #4F311A) !important; }
+.frame--hero .sc-brass { padding: 18px !important; }
+.frame--small .sc-brass, .frame--inset .sc-brass { padding: 8px !important; background-size: 180px !important; }
+@media (max-width: 640px) { .frame .sc-brass { padding: 10px !important; } .frame--small .sc-brass, .frame--inset .sc-brass { padding: 6px !important; } }
+/* small overlapping photos keep just the thin brown outline */
+.frame--small .sc-brass, .frame--inset .sc-brass { padding: 0 !important; background: none !important; }
+.frame--small .sc-line, .frame--inset .sc-line { padding: 0 !important; background: none !important; }
