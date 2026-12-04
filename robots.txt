@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://darna-iowa.com/sitemap.xml
+Sitemap: https://darnabyghadeer.com/sitemap.xml
