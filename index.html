@@ -56,7 +56,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Montserrat:wght@500;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=202612031810" />
+  <link rel="stylesheet" href="styles.css?v=202612050739" />
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -118,7 +118,7 @@
 
       <div class="hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow reveal">Welcome home <span class="eyebrow-dot">·</span> 100% Halal</p>
+          <p class="eyebrow reveal">Welcome home</p>
           <h1 class="hero-title reveal">
             The taste of <em>home,</em><br/>
             served at our table.
@@ -137,10 +137,6 @@
           <div class="frame frame--hero frame--hairline">
             <div class="sc-brass"><div class="sc-line"><img src="images/darna-platter-white.jpg" alt="The Darna Platter from above: chicken and beef shawarma, hummus, falafel, salad, fries and pita on a wooden board" fetchpriority="high" /></div></div>
           </div>
-          <div class="hero-badge">
-            <svg><use href="#star"/></svg>
-            <span>100%<br/>Halal</span>
-          </div>
         </div>
       </div>
 
@@ -149,7 +145,6 @@
     <!-- ============ Ribbon ============ -->
     <div class="ribbon" aria-hidden="true">
       <div class="ribbon-track">
-        <span>100% Halal</span><svg><use href="#star"/></svg>
         <span>Shawarma</span><svg><use href="#star"/></svg>
         <span>Falafel</span><svg><use href="#star"/></svg>
         <span>Hummus</span><svg><use href="#star"/></svg>
@@ -158,7 +153,6 @@
         <span>Baklava</span><svg><use href="#star"/></svg>
         <span>Cardamom Tea</span><svg><use href="#star"/></svg>
         <!-- duplicate for seamless loop -->
-        <span>100% Halal</span><svg><use href="#star"/></svg>
         <span>Shawarma</span><svg><use href="#star"/></svg>
         <span>Falafel</span><svg><use href="#star"/></svg>
         <span>Hummus</span><svg><use href="#star"/></svg>
@@ -226,7 +220,7 @@
           <div class="section-head center">
             <p class="section-label"><span>The Menu</span></p>
             <h2 class="section-title">Something for <em>every</em> table</h2>
-            <p class="menu-note">Everything we serve is <strong>100% halal</strong>. Dine in, take away, or order through DoorDash. Online ordering on our site is coming soon.</p>
+            <p class="menu-note">Dine in, take away, or order through DoorDash. Online ordering on our site is coming soon.</p>
           </div>
 
           <div class="menu-tabs" role="tablist" aria-label="Menu categories">
@@ -242,11 +236,11 @@
           <div class="menu-panel" role="tabpanel" id="m-special" aria-labelledby="t-special">
             <div class="menu-list">
               <h3 class="menu-cat">House Specials</h3>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/darna-platter-top.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Darna Platter</span></div><p class="item-desc">Chicken &amp; beef shawarma, hummus, falafel, salad, fries and pita — made for sharing.</p></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/vegetarian-plate.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Vegetarian Plate</span></div><p class="item-desc">Hummus, falafel, dolma, fresh salad and warm pita.</p></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-meal-top.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Mixed Shawarma Meal</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Mixed Shawarma <small>beef &amp; chicken</small></span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Mixed Shawarma Plate</span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/darna-platter-top.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Darna Platter</span></div><p class="item-desc">A taste of Darna in one platter — chicken shawarma, beef shawarma, falafel, hummus, fresh salad, crispy fries, and pita bread. Perfect for trying a little bit of everything.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/vegetarian-plate.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Vegetarian Plate</span></div><p class="item-desc">3 dolma rolls (vine leaves), 3 falafel pieces, 3 pieces of naan bread, salad, and hummus.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-meal-top.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Mixed Shawarma Meal</span></div><p class="item-desc">Mix of beef and chicken shawarma with fries and a drink.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Mixed Shawarma <small>beef &amp; chicken</small></span></div><p class="item-desc">Mix of beef and chicken shawarma.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Mixed Shawarma Plate</span></div><p class="item-desc">Tender slices of seasoned beef and chicken shawarma, served with fluffy basmati rice and a fresh, crisp salad.</p></div>
             </div>
           </div>
 
@@ -254,19 +248,19 @@
           <div class="menu-panel" role="tabpanel" id="m-shawarma" aria-labelledby="t-shawarma" hidden>
             <div class="menu-list">
               <h3 class="menu-cat">Chicken Shawarma</h3>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-wraps.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Chicken Shawarma</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-meal.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Chicken Shawarma Meal</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/chicken-plate.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Chicken Shawarma Plate</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Chicken Cheese Shawarma</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Chicken Cheese Shawarma Meal</span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-wraps.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Chicken Shawarma</span></div><p class="item-desc">Tender, marinated chicken seasoned with traditional shawarma spices and wrapped fresh.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-meal.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Chicken Shawarma Meal</span></div><p class="item-desc">Chicken shawarma served with crispy fries and a soft drink.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/chicken-plate.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Chicken Shawarma Plate</span></div><p class="item-desc">Tender marinated chicken slices atop rice, drizzled with creamy sauce, accompanied by a fresh salad.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Chicken Cheese Shawarma</span></div><p class="item-desc">Tender chicken shawarma with melted cheese wrapped together for a rich, savory bite.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Chicken Cheese Shawarma Meal</span></div><p class="item-desc">Chicken cheese shawarma served with crispy fries and a soft drink.</p></div>
             </div>
             <div class="menu-list">
               <h3 class="menu-cat">Beef Shawarma</h3>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-wrap-fries.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Beef Shawarma Meal</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/wrap-fries.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Beef Cheese Shawarma Meal</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Beef Shawarma</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Beef Cheese Shawarma</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Beef Shawarma Plate</span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/shawarma-wrap-fries.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Beef Shawarma Meal</span></div><p class="item-desc">Beef shawarma served with crispy fries and a soft drink.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/wrap-fries.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Beef Cheese Shawarma Meal</span></div><p class="item-desc">Beef cheese shawarma served with crispy fries and a soft drink.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Beef Shawarma</span></div><p class="item-desc">Tender, seasoned beef shawarma wrapped fresh with traditional Mediterranean flavors.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Beef Cheese Shawarma</span></div><p class="item-desc">Savory beef shawarma topped with melted cheese and wrapped fresh.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Beef Shawarma Plate</span></div><p class="item-desc">Tender beef shawarma served as a hearty plate with rice and salad.</p></div>
             </div>
             <p class="menu-foot"><strong>Meal</strong> — served with fries &amp; garlic sauce. <strong>Plate</strong> — served over rice with salad.</p>
           </div>
@@ -275,12 +269,12 @@
           <div class="menu-panel" role="tabpanel" id="m-falafel" aria-labelledby="t-falafel" hidden>
             <div class="menu-list">
               <h3 class="menu-cat">Falafel</h3>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/falafel.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Falafel <small>5 pieces</small></span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/falafel-plate.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Falafel Plate</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/falafel-sandwich.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Falafel Sandwich</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Falafel Sandwich Meal</span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/falafel.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Falafel <small>5 pieces</small></span></div><p class="item-desc">Five crispy falafel pieces made with chickpeas, herbs, and Mediterranean spices, served with tahini sauce.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/falafel-plate.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Falafel Plate</span></div><p class="item-desc">Falafel and salad plate.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/falafel-sandwich.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Falafel Sandwich</span></div><p class="item-desc">Crispy falafel wrapped with fresh vegetables and flavorful sauce.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Falafel Sandwich Meal</span></div><p class="item-desc">Falafel sandwich served with crispy fries and a soft drink.</p></div>
               <h3 class="menu-cat">Salads</h3>
-              <div class="item"><div class="item-row"><span class="item-name">Salad</span></div><p class="item-desc">Crisp lettuce, tomato, cucumber and a bright lemon dressing.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Salad</span></div><p class="item-desc">Fresh, crisp vegetables tossed in a refreshing dressing, topped with crunchy walnuts and sweet dried cranberries.</p></div>
             </div>
           </div>
 
@@ -288,18 +282,18 @@
           <div class="menu-panel" role="tabpanel" id="m-apps" aria-labelledby="t-apps" hidden>
             <div class="menu-list">
               <h3 class="menu-cat">Appetizers &amp; Sides</h3>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/dolma.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Dolma <small>5 rolls</small></span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/dolma.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Dolma <small>5 rolls</small></span></div><p class="item-desc">Stuffed grape leaves with rice and herbs, served with shredded lettuce.</p></div>
               <div class="item has-photo"><span class="half-plate"><img src="images/plates/lentil-soup.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Lentil Soup</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/hummus.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Hummus</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/pita.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Pita Bread</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/rice.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Rice</span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/hummus.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Hummus</span></div><p class="item-desc">Creamy chickpea dip blended with tahini, lemon, and garlic.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/pita.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Pita Bread</span></div><p class="item-desc">Soft, fluffy pita bread, perfect for dipping or pairing with your favorite Mediterranean spreads.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/rice.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Rice</span></div><p class="item-desc">Fluffy, aromatic rice seasoned with Mediterranean spices.</p></div>
             </div>
             <div class="menu-list">
               <h3 class="menu-cat menu-cat--spacer" aria-hidden="true">Appetizers &amp; Sides</h3>
               <div class="item has-photo"><span class="half-plate"><img src="images/plates/fries.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">French Fries</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/baba-ghanoug.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Baba Ghanoug</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Chicken Loaded Fries</span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Beef Loaded Fries</span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/baba-ghanoug.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Baba Ghanoug</span></div><p class="item-desc">Smoky roasted eggplant dip blended with tahini, garlic, and lemon juice.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Chicken Loaded Fries</span></div><p class="item-desc">Crispy fries topped with juicy chicken shawarma, garlic sauce and cheese.</p></div>
+              <div class="item"><div class="item-row"><span class="item-name">Beef Loaded Fries</span></div><p class="item-desc">Golden fries loaded with flavorful beef shawarma, tahini sauce and cheese.</p></div>
             </div>
           </div>
 
@@ -307,13 +301,13 @@
           <div class="menu-panel" role="tabpanel" id="m-sweets" aria-labelledby="t-sweets" hidden>
             <div class="menu-list">
               <h3 class="menu-cat">Dessert</h3>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/baklava-tray.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Baklava</span></div></div>
-              <div class="item has-photo"><span class="half-plate"><img src="images/plates/cheesecake.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Mini Cheesecake <small>4 pcs</small></span></div></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/baklava-tray.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Baklava</span></div><p class="item-desc">Three pieces of sweet, flaky pastry filled with nuts and finished with delicious syrup.</p></div>
+              <div class="item has-photo"><span class="half-plate"><img src="images/plates/cheesecake.jpg" alt="" loading="lazy" /></span><div class="item-row"><span class="item-name">Mini Cheesecake <small>4 pcs</small></span></div><p class="item-desc">Creamy mini cheesecakes with assorted toppings, including chocolate chip and berry swirl, served in four pieces.</p></div>
               <h3 class="menu-cat">Drinks</h3>
               <div class="item"><div class="item-row"><span class="item-name">Green Tea with Cardamom</span></div></div>
               <div class="item"><div class="item-row"><span class="item-name">Black Tea with Cardamom</span></div></div>
               <div class="item"><div class="item-row"><span class="item-name">Tea Pot with Cardamom <small>green or black · 4 cups</small></span></div></div>
-              <div class="item"><div class="item-row"><span class="item-name">Soft Drink</span></div></div>
+              <div class="item"><div class="item-row"><span class="item-name">Soft Drink</span></div><p class="item-desc">Choose from a selection of refreshing Pepsi products.</p></div>
             </div>
           </div>
 
@@ -321,7 +315,7 @@
           <div class="menu-panel" role="tabpanel" id="m-kids" aria-labelledby="t-kids" hidden>
             <div class="menu-list">
               <h3 class="menu-cat">Kids Meals</h3>
-              <div class="item"><div class="item-row"><span class="item-name">Mini Shawarma</span></div></div>
+              <div class="item"><div class="item-row"><span class="item-name">Mini Shawarma</span></div><p class="item-desc">A kid-sized shawarma with tender, seasoned chicken — simple, tasty, and perfect for little appetites. With fries and juice.</p></div>
               <div class="item"><div class="item-row"><span class="item-name">Mini Chicken Plate</span></div></div>
             </div>
           </div>
@@ -349,7 +343,7 @@
           <h2 class="section-title light reveal">Feeding your <em>gatherings.</em></h2>
           <p class="reveal">
             Office lunches, family celebrations, Eid and graduation parties — we'll bring the generous spread.
-            Shawarma trays, falafel, hummus, salads, rice and baklava, prepared fresh, 100% halal, and packed to share.
+            Shawarma trays, falafel, hummus, salads, rice and baklava, prepared fresh and packed to share.
           </p>
           <ul class="cater-list reveal">
             <li>Shawarma &amp; wrap trays</li>
@@ -446,6 +440,7 @@
         <a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#catering">Catering</a><a href="#visit">Contact</a>
       </nav>
       <p class="footer-small">© <span id="year">2026</span> Darna Mediterranean Grill. Made with love, served with generosity.</p>
+      <p class="footer-halal">100% Halal</p>
     </div>
   </footer>
 
@@ -455,6 +450,6 @@
     <img alt="" />
   </div>
 
-  <script src="main.js?v=202612031810"></script>
+  <script src="main.js?v=202612050739"></script>
 </body>
 </html>

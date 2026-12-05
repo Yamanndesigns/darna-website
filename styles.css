@@ -1037,3 +1037,7 @@ a { color: inherit; }
 /* Appetizers split into two columns; the right column's heading only keeps the rows aligned */
 .menu-cat--spacer { visibility: hidden; }
 @media (max-width: 900px) { .menu-cat--spacer { display: none; } }
+
+/* the site's single halal mention, at the very bottom */
+.footer-halal { margin: 0 0 6px; font-family: var(--f-sans); font-size: 12px; letter-spacing: .28em; text-transform: uppercase; color: var(--gold); opacity: .9; text-align: center; }
+.footer-inner .footer-halal { margin-top: -14px; }
